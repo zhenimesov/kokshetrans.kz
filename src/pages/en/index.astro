@@ -1,9 +1,9 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
-import Publications from '../../components/Publications.astro';
 ---
 
-<Layout title="Kokshe Trans Logistics — Reliable Logistics and Freight Transportation in Kazakhstan" lang="en">
+<Layout title="Kokshe Trans Logistics — Reliable Logistics and Freight Transportation in Kazakhstan" lang="en" description="Kokshe Trans Logistics (Kokshetau) — rail, road and container freight across Kazakhstan, the CIS and to China, plus customs clearance and warehousing.">
 
 	<!-- Hero Section -->
 	<section class="hero" aria-labelledby="hero-title">
@@ -19,15 +19,15 @@ import Publications from '../../components/Publications.astro';
 				<li><strong>Rail and road freight:</strong> we select the optimal transport for the nature, dimensions and delivery deadlines of your goods.</li>
 				<li><strong>Container shipping:</strong> we ensure cargo safety and smooth transshipment on multimodal routes.</li>
 				<li><strong>Customs clearance:</strong> we prepare declarations, calculate duties and handle inspections with no delays at the border.</li>
-				<li><strong>Warehousing:</strong> we provide custody storage, consolidation, labelling and cargo handling at modern terminals.</li>
+				<li><strong>Warehousing:</strong> we provide safekeeping, consolidation, labelling and cargo handling at modern terminals.</li>
 			</ul>
 			<p class="hero-description">We work on a single-point-of-contact basis: a dedicated manager is assigned to your project, monitors every kilometre of the route and takes full responsibility for meeting deadlines.</p>
 			<div class="hero-actions">
-				<a href="/kokshetrans.kz/en/contacts" class="btn btn-primary btn-lg">
+				<a href={url('en/contacts')} class="btn btn-primary btn-lg">
 					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
 					Send a request
 				</a>
-				<a href="/kokshetrans.kz/en/services" class="btn btn-outline btn-lg">
+				<a href={url('en/services')} class="btn btn-outline btn-lg">
 					Our services
 					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
 				</a>
@@ -63,7 +63,7 @@ import Publications from '../../components/Publications.astro';
 			<header class="section-header">
 				<h2 id="services-title" class="section-title">Our services</h2>
 				<p class="section-subtitle">Full-cycle turnkey logistics — from route planning to handing the cargo over to the consignee</p>
-				<a href="/kokshetrans.kz/en/services" class="section-link">All services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+				<a href={url('en/services')} class="section-link">All services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 			</header>
 
 			<div class="services-grid">
@@ -81,7 +81,7 @@ import Publications from '../../components/Publications.astro';
 						<li><strong>Freight forwarding and documentation:</strong> we ensure correct transport documents and protect the client's interests at stations.</li>
 						<li><strong>Real-time cargo tracking:</strong> we provide up-to-date wagon location data and estimated arrival times.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/services#rail" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/services#rail')} class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="truck">
@@ -98,7 +98,7 @@ import Publications from '../../components/Publications.astro';
 						<li><strong>Express delivery across Kazakhstan:</strong> urgent shipments on priority routes in the shortest possible time.</li>
 						<li><strong>Liability and cargo insurance:</strong> full financial protection of the goods throughout the entire route.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/services#truck" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/services#truck')} class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="container">
@@ -115,7 +115,7 @@ import Publications from '../../components/Publications.astro';
 						<li><strong>Refrigerated transport:</strong> perishable and temperature-sensitive cargo carried at the required temperature.</li>
 						<li><strong>Multimodal solutions (sea + rail + road):</strong> integration of different transport modes for door-to-door delivery under a single transport document.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/services#container" class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/services#container')} class="service-link">Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 			</div>
 		</div>
@@ -203,7 +203,7 @@ import Publications from '../../components/Publications.astro';
 							<span class="btn-loading" style="display: none;">Sending...</span>
 						</button>
 						<div id="ctaStatus" class="form-status" style="display: none;"></div>
-						<p class="form-note">By clicking the button, you agree to the <a href="#">processing of personal data</a></p>
+						<label class="form-note form-consent"><input type="checkbox" id="cta-consent" name="consent" required> <span>I agree to the <a href={url('en/privacy')} target="_blank">processing of my personal data</a></span></label>
 					</form>
 				</div>
 			</div>
@@ -702,6 +702,8 @@ import Publications from '../../components/Publications.astro';
 		margin: 0.5rem 0 0;
 	}
 
+	.form-consent { display: flex; gap: 0.5rem; align-items: flex-start; cursor: pointer; text-align: left; }
+	.form-consent input { margin-top: 0.2rem; flex-shrink: 0; width: auto; }
 	.form-note a { color: var(--accent-light); text-decoration: underline; }
 
 	.form-status {
@@ -823,8 +825,10 @@ import Publications from '../../components/Publications.astro';
 			const name = document.getElementById('cta-name');
 			const phone = document.getElementById('cta-phone');
 			const cargo = document.getElementById('cta-cargo');
+			const consent = document.getElementById('cta-consent');
 
-			if (!name.value || !phone.value || phone.value.length < 18) {
+			consent.parentElement.style.color = consent.checked ? '' : '#ef9a9a';
+			if (!name.value || !phone.value || phone.value.length < 18 || !consent.checked) {
 				name.style.borderColor = !name.value ? 'rgba(244, 67, 54, 0.5)' : '';
 				phone.style.borderColor = (!phone.value || phone.value.length < 18) ? 'rgba(244, 67, 54, 0.5)' : '';
 				return;
@@ -839,7 +843,7 @@ import Publications from '../../components/Publications.astro';
 
 			try {
 				const website = ctaForm.querySelector('[name="website"]')?.value || '';
-				await sendLead({ source: 'cta', name: name.value, phone: phone.value, cargo: cargo.value, website });
+				await sendLead({ source: 'cta', name: name.value, phone: phone.value, cargo: cargo.value ? cargo.options[cargo.selectedIndex].text : '', website });
 
 				ctaStatus.textContent = 'Request sent! We will contact you shortly.';
 				ctaStatus.className = 'form-status success';

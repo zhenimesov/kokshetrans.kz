@@ -1,14 +1,15 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="Вход для администратора — Кокше Транс Логистик" lang="ru">
+<Layout title="Вход для администратора — Кокше Транс Логистик" lang="ru" noindex>
     <div class="login-page">
         <div class="container">
             <div class="login-card">
                 <div class="login-header">
                     <div class="login-brand">
-                        <img src="/kokshetrans.kz/logo.svg" alt="Кокше Транс Логистик" class="login-logo">
+                        <img src={url('logo.svg')} alt="Кокше Транс Логистик" class="login-logo">
                         <span class="login-brand-text">Кокше Транс Логистик</span>
                     </div>
                     <h1>Вход в систему</h1>
@@ -50,7 +51,7 @@ import Layout from '../../layouts/Layout.astro';
                         <div class="form-group">
                             <label for="postImage">Изображение публикации (URL)</label>
                             <input type="url" id="postImage" placeholder="https://example.com/image.jpg">
-                            <p class="field-hint">Можно вставить ссылку на фото. Если оставить пустым — будет показан плашка без изображения.</p>
+                            <p class="field-hint">Можно вставить ссылку на фото. Если оставить пустым — будет показана плашка без изображения.</p>
                         </div>
 
                         <div class="form-group">

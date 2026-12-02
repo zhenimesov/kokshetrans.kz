@@ -1,6 +1,17 @@
 ---
+import { url } from '../lib/url.js';
+const target = url('ru');
 ---
-
-<script>
-	window.location.href = '/kokshetrans.kz/ru';
-</script>
+<!doctype html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="robots" content="noindex" />
+	<meta http-equiv="refresh" content={`0; url=${target}`} />
+	<link rel="canonical" href={target} />
+	<title>Кокше Транс Логистик</title>
+</head>
+<body>
+	<a href={target}>Кокше Транс Логистик</a>
+</body>
+</html>

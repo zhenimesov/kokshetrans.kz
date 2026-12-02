@@ -1,14 +1,15 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="Admin Login — Kokshe Trans Logistics" lang="en">
+<Layout title="Admin Login — Kokshe Trans Logistics" lang="en" noindex>
     <div class="login-page">
         <div class="container">
             <div class="login-card">
                 <div class="login-header">
                     <div class="login-brand">
-                        <img src="/kokshetrans.kz/logo.svg" alt="Kokshe Trans Logistics" class="login-logo">
+                        <img src={url('logo.svg')} alt="Kokshe Trans Logistics" class="login-logo">
                         <span class="login-brand-text">Kokshe Trans Logistics</span>
                     </div>
                     <h1>System Login</h1>

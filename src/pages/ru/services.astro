@@ -1,14 +1,15 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="Услуги — Кокше Транс Логистик" lang="ru">
+<Layout title="Услуги — Кокше Транс Логистик" lang="ru" description="Услуги Кокше Транс Логистик: железнодорожные и автомобильные перевозки, контейнерные перевозки, таможенное оформление, складские услуги и страхование грузов.">
 	<!-- Page Header -->
 	<header class="page-header" aria-labelledby="page-title">
 		<div class="container">
-			<nav class="breadcrumb" aria-label="Breadcrumb">
+			<nav class="breadcrumb" aria-label="Хлебные крошки">
 				<ol>
-					<li><a href="/kokshetrans.kz/ru">Главная</a></li>
+					<li><a href={url('ru')}>Главная</a></li>
 					<li aria-current="page">Услуги</li>
 				</ol>
 			</nav>
@@ -18,7 +19,7 @@ import Layout from '../../layouts/Layout.astro';
 	</header>
 
 	<!-- Services Grid -->
-	<section class="services-list" aria-labelledby="services-title">
+	<section class="services-list" aria-label="Основные услуги">
 		<div class="container">
 			<div class="services-grid">
 				<article class="service-card" id="rail">
@@ -35,7 +36,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Экспедирование и документальное сопровождение:</strong> обеспечиваем корректное оформление перевозочных документов и защиту интересов клиента на станциях.</li>
 						<li><strong>Отслеживание груза в реальном времени:</strong> предоставляем актуальные данные о дислокации вагонов и прогнозируемом времени прибытия.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="truck">
@@ -52,7 +53,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Экспресс-доставка по Казахстану:</strong> выполняем срочные перевозки по приоритетным маршрутам в максимально сжатые сроки.</li>
 						<li><strong>Страхование ответственности и груза:</strong> гарантируем полную материальную защиту перевозимых ценностей на протяжении всего маршрута.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="container">
@@ -69,7 +70,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Рефрижераторные перевозки:</strong> транспортировка скоропортящихся и термочувствительных грузов с соблюдением заданного температурного режима.</li>
 						<li><strong>Мультимодальные решения (море + железная дорога + авто):</strong> комплексная интеграция различных видов транспорта для доставки грузов «от двери до двери» по единому транспортному документу.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="customs">
@@ -86,7 +87,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Представительство в таможенных органах:</strong> комплексная защита интересов декларанта при проведении таможенного контроля и досмотров.</li>
 						<li><strong>Консалтинг в сфере ВЭД:</strong> профессиональные консультации по вопросам таможенного права, валютного контроля и оптимизации логистических цепочек.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="warehouse">
@@ -103,7 +104,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Автоматизированный WMS-учет:</strong> точный адресный учет товаров, контроль сроков годности и проведение плановых инвентаризаций.</li>
 						<li><strong>Распределительная логистика (Last Mile):</strong> организация финального этапа доставки укомплектованных партий до конечных получателей.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="insurance">
@@ -120,7 +121,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Страхование ответственности перевозчика и экспедитора:</strong> комплексная минимизация рисков при реализации сложных логистических проектов.</li>
 						<li><strong>Индивидуальные условия для постоянных партнеров:</strong> гибкая система тарификации и оформление генеральных страховых полисов для регулярных грузопотоков.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 			</div>
 		</div>
@@ -140,7 +141,7 @@ import Layout from '../../layouts/Layout.astro';
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="16" r="2"/><circle cx="16" cy="16" r="2"/></svg>
 					</div>
-					<h2 class="service-title">Различный подвижной состав</h2>
+					<h3 class="service-title">Различный подвижной состав</h3>
 					<p class="service-description">Обеспечиваем подачу технически исправного и сертифицированного подвижного состава под специфические требования груза и проектные объемы.</p>
 					<ul class="service-features">
 						<li><strong>Железнодорожный подвижной состав:</strong> зерновозы, полувагоны и фитинговые платформы (контейнеровозы).</li>
@@ -148,14 +149,14 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Специализированная техника:</strong> низкорамные тралы и усиленные платформы для перевозки негабаритных и тяжеловесных грузов.</li>
 						<li><strong>Инженерный подбор транспорта:</strong> расчет оптимальной конфигурации подвижного состава под габариты, вес и условия транспортировки партии.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="terminal">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
 					</div>
-					<h2 class="service-title">Терминальные услуги</h2>
+					<h3 class="service-title">Терминальные услуги</h3>
 					<p class="service-description">Выполняем полный комплекс операций по терминальной обработке грузов на железнодорожных станциях и в морских портах с соблюдением норм безопасности и учета.</p>
 					<ul class="service-features">
 						<li><strong>Прием и выдача грузов:</strong> регламентированное проведение погрузочно-разгрузочных и приемо-сдаточных операций.</li>
@@ -163,14 +164,14 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Координация с инфраструктурой:</strong> оперативное взаимодействие со службами станционных и портовых складов для исключения простоев.</li>
 						<li><strong>Инструментальный и визуальный контроль:</strong> весовой контроль, коммерческий осмотр и обязательная фотофиксация состояния груза на каждом этапе.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="local">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20"/></svg>
 					</div>
-					<h2 class="service-title">Местные перевозки (Кокшетау, Байсерке)</h2>
+					<h3 class="service-title">Местные перевозки (Кокшетау, Байсерке)</h3>
 					<p class="service-description">Организуем локальную транспортную логистику на территории г. Кокшетау, п. Байсерке и прилегающих районов для бесперебойного снабжения объектов и вывоза грузов со станций.</p>
 					<ul class="service-features">
 						<li><strong>Доставка «от двери до двери»:</strong> прямая транспортировка между терминалами, складами и производственными площадками.</li>
@@ -178,14 +179,14 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Работа с любыми объемами:</strong> обслуживание как малых коммерческих партий, так и крупных оптовых грузопотоков.</li>
 						<li><strong>Грузоподъемность до 20 тонн:</strong> предоставление автотранспорта соответствующего тоннажа под конкретную заявку.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="international">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
 					</div>
-					<h2 class="service-title">Международные маршруты</h2>
+					<h3 class="service-title">Международные маршруты</h3>
 					<p class="service-description">Осуществляем организацию международных и транзитных перевозок по ключевым евразийским направлениям: Китай — РФ / Европа / Узбекистан, а также Казахстан — Китай / Россия / Турция / Афганистан и др.</p>
 					<ul class="service-features">
 						<li><strong>Железнодорожные и автомобильные перевозки в сообщении с КНР:</strong> регулярные экспортно-импортные отправки с сопровождением на пограничных переходах.</li>
@@ -193,14 +194,14 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Маршрутизация по странам СНГ и ближнему зарубежью:</strong> разработка оптимальных транзитных коридоров с учетом пропускной способности инфраструктуры.</li>
 						<li><strong>Мультимодальные схемы через порты:</strong> интеграция морского, железнодорожного и автомобильного транспорта в единую цепь поставок.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="container-ops">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
 					</div>
-					<h2 class="service-title">Выдача и прием контейнеров</h2>
+					<h3 class="service-title">Выдача и прием контейнеров</h3>
 					<p class="service-description">Обеспечиваем регламентированное проведение контейнерных операций на станциях и терминалах с полным документальным и техническим контролем.</p>
 					<ul class="service-features">
 						<li><strong>Документальное оформление:</strong> подготовка и закрытие полного пакета перевозочных и приемо-сдаточных документов.</li>
@@ -208,7 +209,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Комплексное сопровождение:</strong> диспетчерский контроль на всех этапах перемещения и обработки контейнерного оборудования.</li>
 						<li><strong>Взаимодействие с линиями и терминалами:</strong> урегулирование операционных вопросов с собственниками контейнеров и терминальными операторами.</li>
 					</ul>
-					<a href="/kokshetrans.kz/ru/contacts" class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 			</div>
 		</div>
@@ -220,7 +221,7 @@ import Layout from '../../layouts/Layout.astro';
 			<div class="cta-content">
 				<h2 id="cta-title" class="cta-title">Требуется индивидуальное логистическое решение?</h2>
 				<p class="cta-description">Проектируем комплексные цепи поставок под нестандартные требования, проектные объемы и особые условия перевозки. Направьте запрос — профильный специалист свяжется с вами в течение 15 минут для детального анализа задачи и подготовки коммерческого предложения.</p>
-				<a href="/kokshetrans.kz/ru/contacts" class="btn btn-primary btn-lg">Получить консультацию</a>
+				<a href={url('ru/contacts')} class="btn btn-primary btn-lg">Получить консультацию</a>
 			</div>
 		</div>
 	</section>

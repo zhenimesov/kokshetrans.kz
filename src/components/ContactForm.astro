@@ -1,4 +1,6 @@
 ---
+import { url } from '../lib/url.js';
+
 interface Props {
   lang?: 'ru' | 'en';
 }
@@ -7,8 +9,6 @@ const { lang = 'ru' } = Astro.props;
 
 const texts = {
   ru: {
-    title: 'Оставить заявку',
-    subtitle: 'Заполните форму, и мы свяжемся с вами в течение 15 минут.',
     name: 'Ваше имя',
     namePlaceholder: 'Иван Иванов',
     phone: 'Телефон',
@@ -19,11 +19,12 @@ const texts = {
     sending: 'Отправка...',
     success: 'Заявка отправлена! Мы свяжемся с вами в ближайшее время.',
     error: 'Ошибка отправки. Попробуйте еще раз или позвоните нам напрямую.',
-    required: 'Обязательное поле'
+    required: 'Обязательное поле',
+    consentBefore: 'Я согласен(-на) на ',
+    consentLink: 'обработку персональных данных',
+    consentError: 'Нужно согласие на обработку данных'
   },
   en: {
-    title: 'Request a Quote',
-    subtitle: 'Fill out the form and we will contact you within 15 minutes.',
     name: 'Your Name',
     namePlaceholder: 'John Doe',
     phone: 'Phone',
@@ -34,7 +35,10 @@ const texts = {
     sending: 'Sending...',
     success: 'Request sent! We will contact you shortly.',
     error: 'Failed to send. Please try again or call us directly.',
-    required: 'Required field'
+    required: 'Required field',
+    consentBefore: 'I agree to the ',
+    consentLink: 'processing of my personal data',
+    consentError: 'Your consent is required'
   }
 };
 
@@ -59,6 +63,13 @@ const t = texts[lang];
     </div>
     <div class="hp-field" aria-hidden="true" style="position:absolute;left:-9999px;">
       <input type="text" name="website" tabindex="-1" autocomplete="off">
+    </div>
+    <div class="form-group form-consent">
+      <label class="consent-label">
+        <input type="checkbox" id="consent" name="consent" required aria-required="true">
+        <span>{t.consentBefore}<a href={url(`${lang}/privacy`)} target="_blank">{t.consentLink}</a></span>
+      </label>
+      <span class="error-msg" data-for="consent" aria-live="polite">{t.consentError}</span>
     </div>
     <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
       <span class="btn-text">{t.submit}</span>
@@ -115,12 +126,6 @@ const t = texts[lang];
     // Phone mask
     if (phoneInput) {
       phoneInput.addEventListener('input', () => applyPhoneMask(phoneInput));
-      phoneInput.addEventListener('keydown', (e) => {
-        // Prevent deleting +7
-        if (e.key === 'Backspace' && phoneInput.value.length <= 3) {
-          // e.preventDefault();
-        }
-      });
       phoneInput.addEventListener('focus', () => {
         if (!phoneInput.value) phoneInput.value = '+7 (7';
       });
@@ -164,11 +169,23 @@ const t = texts[lang];
         }
       });
 
+      const consent = form.querySelector('#consent');
+      const consentErr = form.querySelector('[data-for="consent"]');
+      if (consent && !consent.checked) {
+        consent.setAttribute('aria-invalid', 'true');
+        if (consentErr) consentErr.style.display = 'block';
+        valid = false;
+      } else if (consent) {
+        consent.removeAttribute('aria-invalid');
+        if (consentErr) consentErr.style.display = 'none';
+      }
+
       if (!valid) return;
 
       // Собираем данные
       const formData = new FormData(form);
       const data = Object.fromEntries(formData.entries());
+      delete data.consent;
 
       // UI loading
       submitBtn.disabled = true;
@@ -351,6 +368,19 @@ const t = texts[lang];
   @keyframes spin {
     to { transform: rotate(360deg); }
   }
+
+  .consent-label {
+    display: flex;
+    gap: 0.625rem;
+    align-items: flex-start;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    cursor: pointer;
+  }
+
+  .consent-label input { margin-top: 0.2rem; flex-shrink: 0; width: auto; }
+
+  .consent-label a { color: var(--accent-color); }
 
   .form-status {
     padding: 1rem 1.25rem;

@@ -5,7 +5,7 @@
  * Токен НЕ хранится в репозитории. Он лежит в файле tg-config.php
  * уровнем выше папки сайта (httpdocs), куда нет доступа из браузера:
  *
- *   <?php return ['token' => '123:ABC...', 'chat_id' => '-5335737211'];
+ *   <?php return ['token' => '123456:ABC...', 'chat_id' => '-100XXXXXXXXXX'];
  */
 
 header('Content-Type: application/json; charset=utf-8');
@@ -26,6 +26,9 @@ if (!is_file($configFile)) {
     reply(['ok' => false, 'error' => 'not_configured'], 500);
 }
 $config = require $configFile;
+if (!is_array($config) || empty($config['token']) || empty($config['chat_id'])) {
+    reply(['ok' => false, 'error' => 'not_configured'], 500);
+}
 
 $data = json_decode(file_get_contents('php://input', false, null, 0, 10000), true);
 if (!is_array($data)) {
@@ -37,7 +40,7 @@ if (!empty($data['website'])) {
     reply(['ok' => true]);
 }
 
-$clean = fn($v, $max) => mb_substr(trim((string)($v ?? '')), 0, $max);
+$clean = fn($v, $max) => is_scalar($v) ? mb_substr(trim((string)$v), 0, $max) : '';
 $name  = $clean($data['name'] ?? '', 100);
 $phone = $clean($data['phone'] ?? '', 30);
 $cargo = $clean($data['cargo'] ?? '', 500);
@@ -64,7 +67,8 @@ $sources = [
     'contact' => 'Обращение к нам',
     'cta'     => 'Запрос расчёта с главной страницы',
 ];
-$source = $sources[$data['source'] ?? ''] ?? 'Сайт';
+$sourceKey = is_string($data['source'] ?? null) ? $data['source'] : '';
+$source = $sources[$sourceKey] ?? 'Сайт';
 $esc = fn($s) => htmlspecialchars($s, ENT_NOQUOTES, 'UTF-8');
 $when = (new DateTime('now', new DateTimeZone('Asia/Almaty')))->format('d.m.Y H:i');
 
@@ -88,6 +92,5 @@ curl_setopt_array($ch, [
 ]);
 curl_exec($ch);
 $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-curl_close($ch);
 
 reply(['ok' => $status === 200], $status === 200 ? 200 : 502);

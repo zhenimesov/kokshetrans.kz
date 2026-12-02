@@ -1,43 +1,37 @@
-# Astro Starter Kit: Minimal
+# Сайт ТОО «Кокше Транс Логистик»
 
-```sh
-npm create astro@latest -- --template minimal
+Корпоративный сайт на [Astro](https://astro.build), две языковые версии: `/ru/` (основная) и `/en/`.
+
+## Команды
+
+| Команда           | Что делает                                   |
+| :---------------- | :------------------------------------------- |
+| `npm install`     | установить зависимости                       |
+| `npm run dev`     | локальный сервер разработки                  |
+| `npm run build`   | собрать сайт в `./dist/`                     |
+| `npm run preview` | посмотреть собранный сайт локально           |
+
+## Структура
+
+- `src/pages/ru/*`, `src/pages/en/*` — страницы. При правке текста меняйте обе версии.
+- `src/layouts/Layout.astro` — шапка, подвал, мета-теги (SEO, hreflang), переключатель языка.
+- `src/components/ContactForm.astro` — форма заявки на странице контактов.
+- `src/components/PrivacyPolicy.astro` — текст политики конфиденциальности (ru/en).
+- `src/lib/url.js` — построение внутренних ссылок. Адрес сайта и базовый путь задаются только в `astro.config.mjs` (`site`, `base`).
+- `src/lib/lead.js` + `public/send.php` — отправка заявок в Telegram.
+
+## Заявки в Telegram
+
+Формы отправляют заявку POST-запросом в `send.php` на том же хостинге. Токен бота **не хранится в репозитории**:
+он лежит в файле `tg-config.php` уровнем выше папки сайта (`httpdocs`):
+
+```php
+<?php return ['token' => '123456:ABC...', 'chat_id' => '-100XXXXXXXXXX'];
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Не используйте переменные `PUBLIC_*` для секретов: Astro встраивает их в JS, который видит любой посетитель.
 
-## 🚀 Project Structure
+## Публикация
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Сейчас: push в `main` → GitHub Actions (`.github/workflows/deploy.yml`) собирает сайт и публикует на GitHub Pages.
+На GitHub Pages PHP не выполняется, поэтому формы заработают после переезда на хостинг hoster.kz.

@@ -1,15 +1,16 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 import ContactForm from '../../components/ContactForm.astro';
 ---
 
-<Layout title="Контакты — Кокше Транс Логистик" lang="ru">
+<Layout title="Контакты — Кокше Транс Логистик" lang="ru" description="Контакты Кокше Транс Логистик: г. Кокшетау, ул. Сыздыкова 18, телефон +7 705 232 1116, info@kokshetrans.kz. Оставьте заявку на расчёт перевозки.">
 	<!-- Page Header -->
 	<header class="page-header" aria-labelledby="page-title">
 		<div class="container">
-			<nav class="breadcrumb" aria-label="Breadcrumb">
+			<nav class="breadcrumb" aria-label="Хлебные крошки">
 				<ol>
-					<li><a href="/kokshetrans.kz/ru">Главная</a></li>
+					<li><a href={url('ru')}>Главная</a></li>
 					<li aria-current="page">Контакты</li>
 				</ol>
 			</nav>
@@ -19,8 +20,9 @@ import ContactForm from '../../components/ContactForm.astro';
 	</header>
 
 	<!-- Contact Info Cards -->
-	<section class="contact-info" aria-labelledby="info-title">
+	<section class="contact-info" aria-label="Контактная информация">
 		<div class="container">
+			<h2 class="visually-hidden">Контактная информация</h2>
 			<div class="info-grid">
 				<article class="info-card">
 					<div class="info-icon" aria-hidden="true">
@@ -31,7 +33,7 @@ import ContactForm from '../../components/ContactForm.astro';
 						<p>Республика Казахстан, 020000</p>
 						<p>г. Кокшетау, ул. Сыздыкова 18</p>
 					</address>
-					<a href="https://yandex.kz/maps/10243/kokshetau/?ll=69.377033%2C53.284242&z=17" target="_blank" rel="noopener noreferrer" class="info-link">Открыть на карте <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+					<a href="https://yandex.kz/maps/10243/kokshetau/?ll=69.394921%2C53.261981&z=17&pt=69.394921%2C53.261981%2Cpm2rdm" target="_blank" rel="noopener noreferrer" class="info-link">Открыть на карте <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
 				</article>
 
 				<article class="info-card">
@@ -88,6 +90,7 @@ import ContactForm from '../../components/ContactForm.astro';
 					<div class="info-content" style="font-size: 0.85rem;">
 						<p><strong>ТОО «Кокше Транс Логистик»</strong></p>
 						<p>БИН: 240540001545</p>
+						<p>Юридический адрес: Республика Казахстан, 020000, г. Кокшетау, ул. Сыздыкова 18</p>
 						<p>БИК: IRTYKZKA</p>
 						<p>Банк: Филиал АО «ForteBank» г. Кокшетау</p>
 						<p>ИИК (KZT): KZ 9496520F0008048934</p>
@@ -138,7 +141,7 @@ import ContactForm from '../../components/ContactForm.astro';
 			<h2 id="map-title" class="section-title" style="text-align: center; margin-bottom: 1.5rem;">Наш офис на карте</h2>
 			<div class="map-wrapper">
 				<iframe
-					src="https://yandex.kz/map-widget/v1/?ll=69.377033%2C53.284242&z=17&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fll%3D69.377033%252C53.284242%26z%3D17"
+					src="https://yandex.kz/map-widget/v1/?ll=69.394921%2C53.261981&z=17&pt=69.394921%2C53.261981%2Cpm2rdm"
 					width="100%"
 					height="400"
 					frameborder="0"

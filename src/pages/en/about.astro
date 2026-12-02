@@ -1,14 +1,15 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="About Us — Kokshe Trans Logistics" lang="en">
+<Layout title="About Us — Kokshe Trans Logistics" lang="en" description="Kokshe Trans Logistics LLP — a transport and logistics company based in Kokshetau: our mission, values, approach and advantages.">
 	<!-- Page Header -->
 	<header class="page-header" aria-labelledby="page-title">
 		<div class="container">
 			<nav class="breadcrumb" aria-label="Breadcrumb">
 				<ol>
-					<li><a href="/kokshetrans.kz/en">Home</a></li>
+					<li><a href={url('en')}>Home</a></li>
 					<li aria-current="page">About Us</li>
 				</ol>
 			</nav>
@@ -49,7 +50,7 @@ import Layout from '../../layouts/Layout.astro';
 				</div>
 				<div class="intro-image" aria-hidden="true">
 					<div class="image-wrapper">
-						<img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Kokshe Trans Logistics office" loading="lazy">
+						<img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
 					</div>
 				</div>
 			</div>
@@ -111,7 +112,7 @@ import Layout from '../../layouts/Layout.astro';
 	</section>
 
 	<!-- Key Stats -->
-	<section class="key-stats" aria-labelledby="stats-title">
+	<section class="key-stats" aria-label="Company in numbers">
 		<div class="container">
 			<div class="stats-grid">
 				<article class="stat-card">
@@ -119,7 +120,7 @@ import Layout from '../../layouts/Layout.astro';
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 15h18M3 9h18M5 3v18M19 3v18"/></svg>
 					</div>
 					<div class="stat-content">
-						<div class="stat-number" data-target="1200">0</div>
+						<div class="stat-number" data-target="1200">1 200</div>
 						<div class="stat-label">Containers per year</div>
 					</div>
 				</article>
@@ -128,14 +129,14 @@ import Layout from '../../layouts/Layout.astro';
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
 					</div>
 					<div class="stat-content">
-						<div class="stat-number" data-target="15">0</div>
+						<div class="stat-number" data-target="15">15</div>
 						<div class="stat-label">Countries served</div>
 					</div>
 				</article>
 				<article class="stat-card">
 					<svg class="stat-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
 					<div class="stat-content">
-						<div class="stat-number" data-target="12000">0</div>
+						<div class="stat-number" data-target="12000">12 000</div>
 						<div class="stat-label">Tonnes of cargo per year</div>
 					</div>
 				</article>
@@ -144,7 +145,7 @@ import Layout from '../../layouts/Layout.astro';
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
 					</div>
 					<div class="stat-content">
-						<div class="stat-number" data-target="98">0</div>
+						<div class="stat-number" data-target="98">98</div>
 						<div class="stat-label">% on-time delivery</div>
 					</div>
 				</article>
@@ -189,7 +190,7 @@ import Layout from '../../layouts/Layout.astro';
 				</div>
 				<div class="approach-image" aria-hidden="true">
 					<div class="image-wrapper">
-						<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Kokshe Trans Logistics team" loading="lazy">
+						<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
 					</div>
 				</div>
 			</div>
@@ -242,7 +243,7 @@ import Layout from '../../layouts/Layout.astro';
 			<div class="cta-content">
 				<h2 id="cta-title" class="cta-title">Want to become our partner?</h2>
 				<p class="cta-description">We'll discuss your needs and offer the best logistics solution. A dedicated manager will contact you within 15 minutes.</p>
-				<a href="/kokshetrans.kz/en/contacts" class="btn btn-primary btn-lg">Start working together</a>
+				<a href={url('en/contacts')} class="btn btn-primary btn-lg">Start working together</a>
 			</div>
 		</div>
 	</section>
@@ -735,9 +736,9 @@ import Layout from '../../layouts/Layout.astro';
 					function animate(now) {
 						const progress = Math.min((now - start) / duration, 1);
 						const eased = 1 - Math.pow(1 - progress, 3);
-						el.textContent = Math.floor(target * eased).toLocaleString();
+						el.textContent = Math.floor(target * eased).toLocaleString('ru-RU');
 						if (progress < 1) requestAnimationFrame(animate);
-						else el.textContent = target.toLocaleString();
+						else el.textContent = target.toLocaleString('ru-RU');
 					}
 
 					requestAnimationFrame(animate);

@@ -1,0 +1,188 @@
+---
+import { url } from '../lib/url.js';
+
+interface Props {
+	lang: 'ru' | 'en';
+}
+
+const { lang } = Astro.props;
+const updated = lang === 'en' ? '2 December 2026' : '2 декабря 2026 г.';
+---
+
+<header class="page-header" aria-labelledby="page-title">
+	<div class="container">
+		<nav class="breadcrumb" aria-label={lang === 'en' ? 'Breadcrumb' : 'Хлебные крошки'}>
+			<ol>
+				<li><a href={url(lang)}>{lang === 'en' ? 'Home' : 'Главная'}</a></li>
+				<li aria-current="page">{lang === 'en' ? 'Privacy Policy' : 'Политика конфиденциальности'}</li>
+			</ol>
+		</nav>
+		<h1 id="page-title" class="page-title">
+			{lang === 'en' ? 'Privacy Policy' : 'Политика конфиденциальности и обработки персональных данных'}
+		</h1>
+		<p class="page-subtitle">{lang === 'en' ? `Last updated: ${updated}` : `Редакция от ${updated}`}</p>
+	</div>
+</header>
+
+<section class="policy">
+	<div class="container policy-body">
+		{lang === 'ru' ? (
+			<Fragment>
+				<h2>1. Общие положения</h2>
+				<p>Настоящая политика определяет порядок обработки и защиты персональных данных посетителей сайта ТОО «Кокше Транс Логистик» (далее — Компания) в соответствии с Законом Республики Казахстан от 21 мая 2013 года № 94-V «О персональных данных и их защите».</p>
+				<p>Оператор персональных данных: ТОО «Кокше Транс Логистик», БИН 240540001545, юридический адрес: Республика Казахстан, 020000, г. Кокшетау, ул. Сыздыкова 18.</p>
+
+				<h2>2. Какие данные мы собираем</h2>
+				<p>Через формы заявок на сайте мы получаем только те данные, которые вы указываете сами:</p>
+				<ul>
+					<li>имя;</li>
+					<li>номер телефона;</li>
+					<li>описание груза (если вы его указали).</li>
+				</ul>
+				<p>Сайт не использует собственные файлы cookie для отслеживания и рекламы.</p>
+
+				<h2>3. Цели обработки</h2>
+				<ul>
+					<li>связь с вами по оставленной заявке;</li>
+					<li>расчёт стоимости и сроков перевозки, подготовка коммерческого предложения;</li>
+					<li>заключение и исполнение договора, если вы станете нашим клиентом.</li>
+				</ul>
+
+				<h2>4. Основание обработки</h2>
+				<p>Данные обрабатываются на основании вашего согласия, которое вы даёте, отмечая соответствующий пункт перед отправкой формы.</p>
+
+				<h2>5. Передача данных</h2>
+				<p>Заявки с сайта передаются сотрудникам Компании через мессенджер Telegram, серверы которого могут находиться за пределами Республики Казахстан. Отправляя заявку, вы соглашаетесь на такую трансграничную передачу. Компания не продаёт и не передаёт ваши данные третьим лицам, за исключением случаев, предусмотренных законодательством Республики Казахстан.</p>
+
+				<h2>6. Срок хранения</h2>
+				<p>Данные хранятся не дольше, чем требуется для целей обработки, либо до отзыва вашего согласия, если более долгий срок не установлен законодательством.</p>
+
+				<h2>7. Ваши права</h2>
+				<p>Вы вправе узнать, какие ваши данные обрабатываются, потребовать их изменения или удаления, а также отозвать согласие на обработку. Для этого напишите на <a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a> или позвоните по телефону <a href="tel:+77052321116">+7 705 232 1116</a>.</p>
+
+				<h2>8. Защита данных</h2>
+				<p>Компания принимает необходимые организационные и технические меры для защиты персональных данных от неправомерного доступа, изменения, распространения и уничтожения.</p>
+
+				<h2>9. Изменения политики</h2>
+				<p>Компания может обновлять настоящую политику. Действующая редакция всегда опубликована на этой странице.</p>
+			</Fragment>
+		) : (
+			<Fragment>
+				<h2>1. General provisions</h2>
+				<p>This policy sets out how Kokshe Trans Logistics LLP (the "Company") processes and protects the personal data of visitors to this website, in accordance with Law of the Republic of Kazakhstan No. 94-V of 21 May 2013 "On Personal Data and Their Protection".</p>
+				<p>Data controller: Kokshe Trans Logistics LLP, BIN 240540001545, legal address: 18 Syzdykov St., Kokshetau, 020000, Republic of Kazakhstan.</p>
+
+				<h2>2. Data we collect</h2>
+				<p>Through the request forms on this website we receive only the data you provide yourself:</p>
+				<ul>
+					<li>your name;</li>
+					<li>your phone number;</li>
+					<li>a description of your cargo (if provided).</li>
+				</ul>
+				<p>The website does not use its own cookies for tracking or advertising.</p>
+
+				<h2>3. Purposes of processing</h2>
+				<ul>
+					<li>contacting you about your request;</li>
+					<li>calculating shipping cost and transit time and preparing a commercial proposal;</li>
+					<li>concluding and performing a contract if you become our client.</li>
+				</ul>
+
+				<h2>4. Legal basis</h2>
+				<p>Data is processed on the basis of your consent, which you give by ticking the corresponding box before submitting a form.</p>
+
+				<h2>5. Data transfer</h2>
+				<p>Requests from the website are delivered to Company staff via the Telegram messenger, whose servers may be located outside the Republic of Kazakhstan. By submitting a request, you consent to this cross-border transfer. The Company does not sell or share your data with third parties, except as required by the laws of the Republic of Kazakhstan.</p>
+
+				<h2>6. Retention period</h2>
+				<p>Data is kept no longer than necessary for the purposes of processing, or until you withdraw your consent, unless a longer period is required by law.</p>
+
+				<h2>7. Your rights</h2>
+				<p>You may ask which of your data we process, request that it be corrected or deleted, and withdraw your consent at any time. To do so, email <a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a> or call <a href="tel:+77052321116">+7 705 232 1116</a>.</p>
+
+				<h2>8. Data protection</h2>
+				<p>The Company takes appropriate organisational and technical measures to protect personal data against unauthorised access, alteration, disclosure and destruction.</p>
+
+				<h2>9. Changes to this policy</h2>
+				<p>The Company may update this policy. The current version is always published on this page.</p>
+			</Fragment>
+		)}
+	</div>
+</section>
+
+<style>
+	.page-header {
+		background: var(--primary-color);
+		color: var(--bg-white);
+		padding: 4rem 0;
+	}
+
+	.breadcrumb { margin-bottom: 1.5rem; }
+
+	.breadcrumb ol {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		list-style: none;
+		padding: 0;
+		margin: 0;
+		font-size: 0.9375rem;
+		flex-wrap: wrap;
+	}
+
+	.breadcrumb a {
+		color: rgba(255,255,255,0.7);
+		text-decoration: none;
+		transition: color var(--transition-fast);
+	}
+
+	.breadcrumb a:hover { color: var(--accent-color); }
+
+	.breadcrumb li::after {
+		content: '/';
+		color: rgba(255,255,255,0.4);
+		margin-left: 0.5rem;
+	}
+
+	.breadcrumb li:last-child::after { display: none; }
+
+	.breadcrumb li[aria-current="page"] {
+		color: var(--bg-white);
+		font-weight: 500;
+	}
+
+	.page-title {
+		font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+		font-weight: 800;
+		margin: 0 0 1rem;
+		letter-spacing: -0.02em;
+		line-height: 1.2;
+	}
+
+	.page-subtitle {
+		font-size: 1rem;
+		color: rgba(255,255,255,0.8);
+		margin: 0;
+	}
+
+	.policy { padding: 4rem 0 5rem; background: var(--bg-white); }
+
+	.policy-body {
+		max-width: 800px;
+		line-height: 1.75;
+		color: var(--text-color);
+	}
+
+	.policy-body h2 {
+		font-size: 1.25rem;
+		font-weight: 700;
+		color: var(--primary-color);
+		margin: 2rem 0 0.75rem;
+	}
+
+	.policy-body h2:first-child { margin-top: 0; }
+
+	.policy-body ul { padding-left: 1.25rem; }
+
+	.policy-body a { color: var(--accent-color); }
+</style>

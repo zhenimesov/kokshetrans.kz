@@ -1,14 +1,15 @@
 ---
+import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="Services — Kokshe Trans Logistics" lang="en">
+<Layout title="Services — Kokshe Trans Logistics" lang="en" description="Kokshe Trans Logistics services: rail and road freight, container shipping, customs clearance, warehousing and cargo insurance.">
 	<!-- Page Header -->
 	<header class="page-header" aria-labelledby="page-title">
 		<div class="container">
 			<nav class="breadcrumb" aria-label="Breadcrumb">
 				<ol>
-					<li><a href="/kokshetrans.kz/en">Home</a></li>
+					<li><a href={url('en')}>Home</a></li>
 					<li aria-current="page">Services</li>
 				</ol>
 			</nav>
@@ -18,7 +19,7 @@ import Layout from '../../layouts/Layout.astro';
 	</header>
 
 	<!-- Services Grid -->
-	<section class="services-list" aria-labelledby="services-title">
+	<section class="services-list" aria-label="Main services">
 		<div class="container">
 			<div class="services-grid">
 				<article class="service-card" id="rail">
@@ -35,7 +36,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Freight forwarding and documentation:</strong> we ensure correct transport documents and protect the client's interests at stations.</li>
 						<li><strong>Real-time cargo tracking:</strong> we provide up-to-date wagon location data and estimated arrival times.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="truck">
@@ -52,7 +53,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Express delivery across Kazakhstan:</strong> urgent shipments on priority routes in the shortest possible time.</li>
 						<li><strong>Liability and cargo insurance:</strong> full financial protection of the goods throughout the entire route.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="container">
@@ -69,7 +70,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Refrigerated transport:</strong> perishable and temperature-sensitive cargo carried at the required temperature.</li>
 						<li><strong>Multimodal solutions (sea + rail + road):</strong> integration of different transport modes for door-to-door delivery under a single transport document.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="customs">
@@ -86,7 +87,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Representation before customs authorities:</strong> full protection of the declarant's interests during customs control and inspections.</li>
 						<li><strong>Foreign trade consulting:</strong> expert advice on customs law, currency control and supply chain optimisation.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="warehouse">
@@ -94,16 +95,16 @@ import Layout from '../../layouts/Layout.astro';
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
 					</div>
 					<h2 class="service-title">Warehousing and terminal services: efficient management of goods flows</h2>
-					<p class="service-description">We provide a full range of terminal handling and custody storage services at railway stations, ports and modern logistics centres. We integrate warehouse operations into your supply chain for uninterrupted supply to customers and retail outlets.</p>
+					<p class="service-description">We provide a full range of terminal handling and safekeeping services at railway stations, ports and modern logistics centres. We integrate warehouse operations into your supply chain for uninterrupted supply to customers and retail outlets.</p>
 					<ul class="service-features">
-						<li><strong>Custody storage (class A and B):</strong> storage of goods in equipped warehouses in compliance with safety and temperature requirements.</li>
+						<li><strong>Safekeeping (class A and B warehouses):</strong> storage of goods in equipped warehouses in compliance with safety and temperature requirements.</li>
 						<li><strong>Order picking and assembly:</strong> professional order processing, picking and shipment preparation according to the client's procedures.</li>
 						<li><strong>Cross-docking and transshipment:</strong> fast transfer of goods between transport modes without long-term storage.</li>
 						<li><strong>Warehouse handling and packaging:</strong> labelling, repacking, palletising and protective strapping of cargo.</li>
 						<li><strong>Automated WMS inventory:</strong> accurate location-based inventory, shelf-life control and scheduled stocktaking.</li>
 						<li><strong>Distribution logistics (last mile):</strong> final-stage delivery of assembled consignments to end recipients.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="insurance">
@@ -120,7 +121,7 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Carrier and forwarder liability insurance:</strong> comprehensive risk mitigation for complex logistics projects.</li>
 						<li><strong>Special terms for regular partners:</strong> flexible pricing and open cover policies for regular cargo flows.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Calculate cost <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 			</div>
 		</div>
@@ -140,7 +141,7 @@ import Layout from '../../layouts/Layout.astro';
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="16" r="2"/><circle cx="16" cy="16" r="2"/></svg>
 					</div>
-					<h2 class="service-title">Diverse rolling stock</h2>
+					<h3 class="service-title">Diverse rolling stock</h3>
 					<p class="service-description">We supply well-maintained, certified rolling stock for specific cargo requirements and project volumes.</p>
 					<ul class="service-features">
 						<li><strong>Railway rolling stock:</strong> grain hoppers, gondola cars and container flatcars.</li>
@@ -148,29 +149,29 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Specialised equipment:</strong> low-bed trailers and reinforced platforms for oversized and heavy cargo.</li>
 						<li><strong>Engineered vehicle selection:</strong> calculating the optimal vehicle configuration for the dimensions, weight and transport conditions of the shipment.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="terminal">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
 					</div>
-					<h2 class="service-title">Terminal services</h2>
+					<h3 class="service-title">Terminal services</h3>
 					<p class="service-description">We perform the full range of terminal cargo handling at railway stations and seaports in line with safety and accounting standards.</p>
 					<ul class="service-features">
-						<li><strong>Cargo receipt and release:</strong> loading, unloading and handover operations carried out to procedure.</li>
+						<li><strong>Cargo receipt and release:</strong> loading, unloading and handover operations in line with established procedures.</li>
 						<li><strong>Terminal handling and storage:</strong> storage of consignments at equipped and guarded terminal yards.</li>
 						<li><strong>Coordination with infrastructure:</strong> close cooperation with station and port warehouses to avoid downtime.</li>
 						<li><strong>Instrumental and visual inspection:</strong> weight control, commercial inspection and mandatory photo records of cargo condition at every stage.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="local">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20"/></svg>
 					</div>
-					<h2 class="service-title">Local transport (Kokshetau, Bayserke)</h2>
+					<h3 class="service-title">Local transport (Kokshetau, Bayserke)</h3>
 					<p class="service-description">We organise local transport in Kokshetau, Bayserke and surrounding areas for uninterrupted supply to sites and removal of cargo from stations.</p>
 					<ul class="service-features">
 						<li><strong>Door-to-door delivery:</strong> direct transport between terminals, warehouses and production sites.</li>
@@ -178,14 +179,14 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Any volume:</strong> from small commercial consignments to large wholesale cargo flows.</li>
 						<li><strong>Capacity up to 20 tonnes:</strong> vehicles of the right tonnage for each specific order.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="international">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
 					</div>
-					<h2 class="service-title">International routes</h2>
+					<h3 class="service-title">International routes</h3>
 					<p class="service-description">We organise international and transit shipments along key Eurasian routes: China — Russia / Europe / Uzbekistan, and Kazakhstan — China / Russia / Turkey / Afghanistan and more.</p>
 					<ul class="service-features">
 						<li><strong>Rail and road freight to and from China:</strong> regular export and import shipments with support at border crossings.</li>
@@ -193,22 +194,22 @@ import Layout from '../../layouts/Layout.astro';
 						<li><strong>Routing across the CIS and neighbouring countries:</strong> designing optimal transit corridors based on infrastructure capacity.</li>
 						<li><strong>Multimodal schemes via ports:</strong> integrating sea, rail and road transport into a single supply chain.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 
 				<article class="service-card" id="container-ops">
 					<div class="service-icon" aria-hidden="true">
 						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
 					</div>
-					<h2 class="service-title">Container release and receipt</h2>
-					<p class="service-description">We carry out container operations at stations and terminals to procedure, with full documentary and technical control.</p>
+					<h3 class="service-title">Container release and receipt</h3>
+					<p class="service-description">We carry out container operations at stations and terminals in line with established procedures, with full documentary and technical control.</p>
 					<ul class="service-features">
 						<li><strong>Documentation:</strong> preparing and closing the full set of transport and handover documents.</li>
 						<li><strong>Condition inspection (OS/DR):</strong> inspecting and recording container condition at receipt and handover to protect the cargo owner.</li>
 						<li><strong>End-to-end support:</strong> dispatch control at every stage of container movement and handling.</li>
 						<li><strong>Liaison with shipping lines and terminals:</strong> resolving operational issues with container owners and terminal operators.</li>
 					</ul>
-					<a href="/kokshetrans.kz/en/contacts" class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+					<a href={url('en/contacts')} class="service-link">Find out more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
 			</div>
 		</div>
@@ -220,7 +221,7 @@ import Layout from '../../layouts/Layout.astro';
 			<div class="cta-content">
 				<h2 id="cta-title" class="cta-title">Need a custom logistics solution?</h2>
 				<p class="cta-description">We design comprehensive supply chains for non-standard requirements, project volumes and special transport conditions. Send a request — a specialist will contact you within 15 minutes to analyse your task in detail and prepare a commercial proposal.</p>
-				<a href="/kokshetrans.kz/en/contacts" class="btn btn-primary btn-lg">Get a consultation</a>
+				<a href={url('en/contacts')} class="btn btn-primary btn-lg">Get a consultation</a>
 			</div>
 		</div>
 	</section>
