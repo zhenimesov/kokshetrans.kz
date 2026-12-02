@@ -113,7 +113,7 @@ import Publications from '../../components/Publications.astro';
 						<li><strong>Диспетчерский контроль на всём маршруте:</strong> непрерывный мониторинг продвижения контейнеров и оперативное информирование клиента.</li>
 						<li><strong>Широкий парк контейнерного оборудования:</strong> предоставление стандартных (DC), высоких (High Cube) и специализированных контейнеров с открытым верхом (Open Top).</li>
 						<li><strong>Рефрижераторные перевозки:</strong> транспортировка скоропортящихся и термочувствительных грузов с соблюдением заданного температурного режима.</li>
-						<li><strong>Мультимодальные решения (море + ж/д + авто):</strong> комплексная интеграция различных видов транспорта для доставки грузов «от двери до двери» по единому транспортному документу.</li>
+						<li><strong>Мультимодальные решения (море + железная дорога + авто):</strong> комплексная интеграция различных видов транспорта для доставки грузов «от двери до двери» по единому транспортному документу.</li>
 					</ul>
 					<a href="/kokshetrans.kz/ru/services#container" class="service-link">Подробнее <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
 				</article>
@@ -172,6 +172,7 @@ import Publications from '../../components/Publications.astro';
 				</div>
 				<div class="cta-form-wrapper">
 					<form class="cta-form" id="ctaForm" novalidate>
+						<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;">
 						<div class="form-row">
 							<div class="form-group">
 								<label for="cta-name">Ваше имя <span aria-hidden="true">*</span></label>
@@ -754,6 +755,8 @@ import Publications from '../../components/Publications.astro';
 </style>
 
 <script>
+	import { sendLead } from '../../lib/lead.js';
+
 	// Animate counter numbers on scroll
 	const statValues = document.querySelectorAll('.stat-value[data-count]');
 
@@ -835,27 +838,13 @@ import Publications from '../../components/Publications.astro';
 			ctaStatus.style.display = 'none';
 
 			try {
-				const botToken = import.meta.env.PUBLIC_TELEGRAM_BOT_TOKEN;
-				const chatId = '-5335737211';
+				const website = ctaForm.querySelector('[name="website"]')?.value || '';
+				await sendLead({ source: 'cta', name: name.value, phone: phone.value, cargo: cargo.value, website });
 
-				if (!botToken) throw new Error('Missing token');
-
-				const message = `📋 <b>Запрос расчета с сайта</b>\n\n👤 <b>Имя:</b> ${name.value}\n📞 <b>Телефон:</b> ${phone.value}\n📦 <b>Груз:</b> ${cargo.value || 'не указан'}`;
-
-				const res = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
-					method: 'POST',
-					headers: { 'Content-Type': 'application/json' },
-					body: JSON.stringify({ chat_id: chatId, text: message, parse_mode: 'HTML' })
-				});
-
-				if (res.ok) {
-					ctaStatus.textContent = 'Заявка отправлена! Мы свяжемся с вами.';
-					ctaStatus.className = 'form-status success';
-					ctaStatus.style.display = 'block';
-					ctaForm.reset();
-				} else {
-					throw new Error('API error');
-				}
+				ctaStatus.textContent = 'Заявка отправлена! Мы свяжемся с вами.';
+				ctaStatus.className = 'form-status success';
+				ctaStatus.style.display = 'block';
+				ctaForm.reset();
 			} catch (err) {
 				ctaStatus.textContent = 'Ошибка отправки. Попробуйте еще раз.';
 				ctaStatus.className = 'form-status error';
