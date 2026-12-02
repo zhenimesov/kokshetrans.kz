@@ -48,7 +48,23 @@ const t = texts[lang];
       en: { empty: 'No publications yet.' }
     }[lang];
 
-    const posts = JSON.parse(localStorage.getItem('newsPosts') || '[]');
+    const posts = [
+    {
+        title: 'Новые маршруты по Казахстану',
+        date: '2026-11-28',
+        content: 'Мы расширили наши услуги и теперь предлагаем новые маршруты по Казахстану, включая доставку в отдаленные регионы.'
+    },
+    {
+        title: 'Снижение цен на перевозки',
+        date: '2026-11-25',
+        content: 'В связи с оптимизацией процессов мы снижаем цены на перевозки на 15% для всех наших клиентов.'
+    },
+    {
+        title: 'Новые контейнеры для перевозки грузов',
+        date: '2026-11-20',
+        content: 'Мы обновили наш парк контейнеров и теперь предлагаем современные решения для перевозки грузов.'
+    }
+];
 
     if (posts.length === 0) {
       grid.innerHTML = `<p class="empty-posts">${t.empty}</p>`;
@@ -93,7 +109,6 @@ const t = texts[lang];
               <h3 class="card-title">${escapeHtml(post.title)}</h3>
               <p class="card-excerpt">${escapeHtml(post.content)}</p>
               <div class="card-footer">
-                <span class="read-more">Читать →</span>
                 ${post.views ? `<span class="card-views"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>${post.views}</span>` : ''}
               </div>
             </div>
