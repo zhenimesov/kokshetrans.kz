@@ -5,6 +5,8 @@ interface Props {
 }
 
 const { title, lang = 'ru' } = Astro.props;
+const otherLang = lang === 'en' ? 'ru' : 'en';
+const otherPath = Astro.url.pathname.replace(`/${lang}`, `/${otherLang}`);
 ---
 
 <!doctype html>
@@ -47,6 +49,7 @@ const { title, lang = 'ru' } = Astro.props;
 						</svg>
 						<a href="tel:+77052321116" class="phone">+7 705 232 1116</a>
 					</div>
+					<a href={otherPath} class="lang-switch" hreflang={otherLang} lang={otherLang} aria-label={lang === 'en' ? 'Русская версия' : 'English version'}>{otherLang.toUpperCase()}</a>
 					<a href={`/kokshetrans.kz/${lang}/login`} class="btn btn-primary header-login">{lang === 'en' ? 'Client Portal' : 'Личный кабинет'}</a>
 					<button class="mobile-menu-btn" id="mobileMenuBtn" aria-label={lang === 'en' ? 'Open menu' : 'Открыть меню'} aria-expanded="false" aria-controls="mainNav">
 						<span class="hamburger" aria-hidden="true"></span>
@@ -343,6 +346,20 @@ const { title, lang = 'ru' } = Astro.props;
 	}
 
 	.header-contact .phone:hover { color: var(--accent-color); }
+
+	.lang-switch {
+		flex-shrink: 0;
+		padding: 0.375rem 0.625rem;
+		border: 1px solid currentColor;
+		border-radius: 6px;
+		font-weight: 600;
+		font-size: 0.875rem;
+		color: var(--primary-color);
+		text-decoration: none;
+		transition: color var(--transition-fast);
+	}
+
+	.lang-switch:hover { color: var(--accent-color); }
 
 	.header-login {
 		flex-shrink: 0;
