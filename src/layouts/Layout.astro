@@ -11,7 +11,7 @@ const { title, lang = 'ru' } = Astro.props;
 <html lang={lang}>
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="description" content="Кокше Транс Логистик — надежная транспортно-логистическая компания в Казахстане. Ж/Д, авто, контейнерные перевозки, таможенное оформление." />
+		<meta name="description" content="Кокше Транс Логистик — надежная транспортно-логистическая компания в Казахстане. железнодорожные, автомобильные и контейнерные перевозки, таможенное оформление." />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -80,7 +80,7 @@ const { title, lang = 'ru' } = Astro.props;
 				<div class="footer-col">
 					<h4>{lang === 'en' ? 'Services' : 'Услуги'}</h4>
 					<ul>
-						<li><a href={`/kokshetrans.kz/${lang}/services#rail`}>{lang === 'en' ? 'Rail Freight' : 'Ж/Д перевозки'}</a></li>
+						<li><a href={`/kokshetrans.kz/${lang}/services#rail`}>{lang === 'en' ? 'Rail Freight' : 'Железнодорожные перевозки'}</a></li>
 						<li><a href={`/kokshetrans.kz/${lang}/services#truck`}>{lang === 'en' ? 'Trucking' : 'Автоперевозки'}</a></li>
 						<li><a href={`/kokshetrans.kz/${lang}/services#container`}>{lang === 'en' ? 'Container Shipping' : 'Контейнерные перевозки'}</a></li>
 						<li><a href={`/kokshetrans.kz/${lang}/services#customs`}>{lang === 'en' ? 'Customs Clearance' : 'Таможенное оформление'}</a></li>
