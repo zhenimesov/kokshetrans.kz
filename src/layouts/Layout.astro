@@ -71,7 +71,6 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 						<a href="tel:+77052321116" class="phone">+7 705 232 1116</a>
 					</div>
 					<a href={otherPath} class="lang-switch" hreflang={otherLang} lang={otherLang} aria-label={lang === 'en' ? 'Русская версия' : 'English version'}>{otherLang.toUpperCase()}</a>
-					<a href={url(`${lang}/login`)} class="btn btn-primary header-login">{lang === 'en' ? 'Client Portal' : 'Личный кабинет'}</a>
 					<button class="mobile-menu-btn" id="mobileMenuBtn" aria-label={lang === 'en' ? 'Open menu' : 'Открыть меню'} aria-expanded="false" aria-controls="mainNav">
 						<span class="hamburger" aria-hidden="true"></span>
 					</button>
@@ -91,14 +90,6 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 						<span class="logo-text">{lang === 'en' ? 'Kokshe Trans Logistics' : 'Кокше Транс Логистик'}</span>
 					</a>
 					<p class="footer-tagline">{lang === 'en' ? 'Reliable transport and logistics solutions across Kazakhstan, CIS and worldwide.' : 'Надежные транспортно-логистические решения по Казахстану, СНГ и миру.'}</p>
-					<div class="footer-social" aria-label={lang === 'en' ? 'Social links' : 'Социальные сети'}>
-						<a href="#" class="social-link" aria-label="LinkedIn" rel="noopener noreferrer">
-							<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-						</a>
-						<a href="#" class="social-link" aria-label="Telegram" rel="noopener noreferrer">
-							<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm5.171 14.232l-4.803 1.418c-.346.102-.704-.017-1.01-.317l-1.696-1.733-2.739 1.115c-.333.136-.619-.205-.55-.536l.579-2.868-2.049-1.997c-.34-.332-.265-.856.148-1.13l3.432-2.298-1.014-3.632c-.112-.401.288-.744.665-.744h1.635c.227 0 .436.096.59.26l1.407 1.452 2.863-1.123c.346-.136.68.064.905.436l1.879 3.028 3.324-1.584c.396-.189.86.094.93.516l.263 1.499c.053.294-.063.597-.287.816l-3.359 3.17z"/></svg>
-						</a>
-					</div>
 				</div>
 
 				<div class="footer-col">
@@ -117,7 +108,6 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 					<ul>
 						<li><a href={url(`${lang}/about`)}>{lang === 'en' ? 'About Us' : 'О компании'}</a></li>
 						<li><a href={url(`${lang}/contacts`)}>{lang === 'en' ? 'Contacts' : 'Контакты'}</a></li>
-						<li><a href={url(`${lang}/login`)}>{lang === 'en' ? 'Client Portal' : 'Личный кабинет'}</a></li>
 						<li><a href={url(`${lang}/privacy`)}>{lang === 'en' ? 'Privacy Policy' : 'Политика конфиденциальности'}</a></li>
 					</ul>
 				</div>
@@ -393,12 +383,6 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 
 	.lang-switch:hover { color: var(--accent-color); }
 
-	.header-login {
-		flex-shrink: 0;
-		white-space: nowrap;
-		padding: 0.625rem 1.5rem;
-		font-size: 0.9375rem;
-	}
 
 	.mobile-menu-btn {
 		display: none;
@@ -481,29 +465,8 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 		margin: 0 0 1.5rem 0;
 	}
 
-	.footer-social {
-		display: flex;
-		gap: 0.75rem;
-	}
 
-	.social-link {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		width: 40px;
-		height: 40px;
-		border-radius: 50%;
-		background: rgba(255,255,255,0.1);
-		color: var(--bg-white);
-		text-decoration: none;
-		transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-fast);
-	}
 
-	.social-link:hover {
-		background: var(--accent-color);
-		color: var(--bg-white);
-		transform: translateY(-2px);
-	}
 
 	.footer-col .footer-heading {
 		margin: 0 0 1.25rem 0;
@@ -656,7 +619,6 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 
 		.footer-brand { max-width: 320px; margin: 0 auto; }
 		.footer-tagline { max-width: 100%; }
-		.footer-social { justify-content: center; }
 		.footer-col .footer-heading { margin-bottom: 0.75rem; }
 		.footer-col ul li { margin-bottom: 0.5rem; }
 
@@ -667,7 +629,6 @@ const enUrl = lang === 'en' ? canonical : altUrl;
 		.container { padding: 0 1rem; }
 		.logo-text { display: none; }
 		.logo-mark { width: 40px; height: 40px; }
-		.header-login { padding: 0.5rem 1rem; font-size: 0.875rem; }
 		.btn { padding: 0.625rem 1.25rem; font-size: 0.875rem; }
 	}
 </style>

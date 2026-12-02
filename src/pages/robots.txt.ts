@@ -3,8 +3,7 @@ import { url } from '../lib/url.js';
 
 export const GET: APIRoute = ({ site }) => {
 	const body = `User-agent: *
-Disallow: ${url('ru/login')}
-Disallow: ${url('en/login')}
+Disallow:
 
 Sitemap: ${new URL(url('sitemap.xml'), site).href}
 `;
