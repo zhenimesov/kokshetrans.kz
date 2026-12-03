@@ -111,60 +111,6 @@ const updated = lang === 'en' ? '2 December 2026' : '2 декабря 2026 г.';
 </section>
 
 <style>
-	.page-header {
-		background: var(--primary-color);
-		color: var(--bg-white);
-		padding: 4rem 0;
-	}
-
-	.breadcrumb { margin-bottom: 1.5rem; }
-
-	.breadcrumb ol {
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		list-style: none;
-		padding: 0;
-		margin: 0;
-		font-size: 0.9375rem;
-		flex-wrap: wrap;
-	}
-
-	.breadcrumb a {
-		color: rgba(255,255,255,0.7);
-		text-decoration: none;
-		transition: color var(--transition-fast);
-	}
-
-	.breadcrumb a:hover { color: var(--accent-color); }
-
-	.breadcrumb li::after {
-		content: '/';
-		color: rgba(255,255,255,0.4);
-		margin-left: 0.5rem;
-	}
-
-	.breadcrumb li:last-child::after { display: none; }
-
-	.breadcrumb li[aria-current="page"] {
-		color: var(--bg-white);
-		font-weight: 500;
-	}
-
-	.page-title {
-		font-size: clamp(1.75rem, 3.5vw, 2.5rem);
-		font-weight: 800;
-		margin: 0 0 1rem;
-		letter-spacing: -0.02em;
-		line-height: 1.2;
-	}
-
-	.page-subtitle {
-		font-size: 1rem;
-		color: rgba(255,255,255,0.8);
-		margin: 0;
-	}
-
 	.policy { padding: 4rem 0 5rem; background: var(--bg-white); }
 
 	.policy-body {

@@ -3,8 +3,7 @@ import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="Услуги — Кокше Транс Логистик" lang="ru" description="Услуги Кокше Транс Логистик: железнодорожные и автомобильные перевозки, контейнерные перевозки, таможенное оформление, складские услуги и страхование грузов.">
-	<!-- Page Header -->
+<Layout title="Услуги — Кокше Транс Логистик" lang="ru" description="Железнодорожные перевозки, автоперевозки, контейнеры, таможенное оформление, склад и перевалка. Кокше Транс Логистик, Кокшетау.">
 	<header class="page-header" aria-labelledby="page-title">
 		<div class="container">
 			<nav class="breadcrumb" aria-label="Хлебные крошки">
@@ -13,493 +12,102 @@ import Layout from '../../layouts/Layout.astro';
 					<li aria-current="page">Услуги</li>
 				</ol>
 			</nav>
-			<h1 id="page-title" class="page-title">Наши услуги</h1>
-			<p class="page-subtitle">Комплексные транспортно-логистические решения для вашего бизнеса — от планирования маршрута до окончательной доставки груза получателю</p>
+			<h1 id="page-title" class="page-title">Услуги</h1>
+			<p class="page-subtitle">Можно заказать одну услугу, например только подачу вагонов, или всю перевозку целиком, от погрузки до выгрузки.</p>
 		</div>
 	</header>
 
-	<!-- Services Grid -->
-	<section class="services-list" aria-label="Основные услуги">
-		<div class="container">
-			<div class="services-grid">
-				<article class="service-card" id="rail">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 15h18M3 9h18M5 3v18M19 3v18"/><line x1="3" y1="3" x2="21" y2="21"/></svg>
-					</div>
-					<h2 class="service-title">Железнодорожные перевозки: надежная магистральная логистика для вашего бизнеса</h2>
-					<p class="service-description">Обеспечиваем комплексную организацию грузоперевозок железнодорожным транспортом по Республике Казахстан, странам СНГ и транзитным направлениям. Закрываем полный цикл задач — от предоставления подвижного состава и инженерного согласования погрузки до экспедирования и непрерывного диспетчерского контроля.</p>
-					<ul class="service-features">
-						<li><strong>Подбор и подача вагонов:</strong> организуем перевозки в крытых вагонах, полувагонах и на платформах в соответствии с техническими требованиями к грузу.</li>
-						<li><strong>Контейнерные перевозки (20 и 40 футов):</strong> эффективное решение для сохранной транспортировки партий товаров на дальние расстояния.</li>
-						<li><strong>Разработка и согласование схем погрузки:</strong> проводим расчеты и утверждаем техническую документацию для безопасного размещения и крепления грузов.</li>
-						<li><strong>Международные и транзитные маршруты:</strong> координируем прохождение пограничных переходов и взаимодействие с железнодорожными администрациями.</li>
-						<li><strong>Экспедирование и документальное сопровождение:</strong> обеспечиваем корректное оформление перевозочных документов и защиту интересов клиента на станциях.</li>
-						<li><strong>Отслеживание груза в реальном времени:</strong> предоставляем актуальные данные о дислокации вагонов и прогнозируемом времени прибытия.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="truck">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M19 17h2c.6 0 1-.4 1-1v-3.28c0-.51-.32-.95-.78-1.07l-6.1-.61a2.5 2.5 0 0 1-1.64-.9L8.6 8.6a2.5 2.5 0 0 1-.9-1.64L3 3.78C2.88 3.32 2.44 3 2 3H2v2h0"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
-					</div>
-					<h2 class="service-title">Автомобильные перевозки: оперативная логистика «от двери до двери»</h2>
-					<p class="service-description">Обеспечиваем надежную доставку генеральных, сборных и проектных грузов автомобильным транспортом. В нашем распоряжении — современный технически исправный автопарк различной грузоподъемности, что гарантирует своевременную подачу машин и строгое соблюдение графика поставок.</p>
-					<ul class="service-features">
-						<li><strong>Международные и региональные перевозки:</strong> организуем регулярные рейсы по территории Республики Казахстан и за ее пределами.</li>
-						<li><strong>Полная загрузка (FTL) и сборные партии (LTL):</strong> предлагаем эффективные логистические решения как для крупных оптовых поставок, так и для малых партий товара.</li>
-						<li><strong>Перевозка негабаритных и тяжеловесных грузов:</strong> разрабатываем маршруты, подбираем низкорамные тралы и обеспечиваем сопровождение проектных грузов.</li>
-						<li><strong>Специализированный подвижной состав:</strong> предоставляем тентовые полуприцепы, рефрижераторы и бортовые автомобили в соответствии со спецификой груза.</li>
-						<li><strong>Экспресс-доставка по Казахстану:</strong> выполняем срочные перевозки по приоритетным маршрутам в максимально сжатые сроки.</li>
-						<li><strong>Страхование ответственности и груза:</strong> гарантируем полную материальную защиту перевозимых ценностей на протяжении всего маршрута.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="container">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M10 3v18M14 3v18"/></svg>
-					</div>
-					<h2 class="service-title">Контейнерные перевозки: надежная глобальная логистика для вашего бизнеса</h2>
-					<p class="service-description">Организуем международные и внутриреспубликанские перевозки грузов в 20- и 40-футовых контейнерах с использованием железнодорожного, автомобильного и морского транспорта. Обеспечиваем высокую сохранность товарных партий, предсказуемый транзитный срок и полное экспедиторское сопровождение.</p>
-					<ul class="service-features">
-						<li><strong>Контейнерные поезда Китай — Казахстан — Европа:</strong> регулярные отправки по ключевым евразийским транзитным коридорам с приоритетным прохождением границ.</li>
-						<li><strong>Гибкий формат отправок:</strong> организация как одиночных контейнерных перевозок, так и консолидированных групповых партий.</li>
-						<li><strong>Диспетчерский контроль на всём маршруте:</strong> непрерывный мониторинг продвижения контейнеров и оперативное информирование клиента.</li>
-						<li><strong>Широкий парк контейнерного оборудования:</strong> предоставление стандартных (DC), высоких (High Cube) и специализированных контейнеров с открытым верхом (Open Top).</li>
-						<li><strong>Рефрижераторные перевозки:</strong> транспортировка скоропортящихся и термочувствительных грузов с соблюдением заданного температурного режима.</li>
-						<li><strong>Мультимодальные решения (море + железная дорога + авто):</strong> комплексная интеграция различных видов транспорта для доставки грузов «от двери до двери» по единому транспортному документу.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="customs">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M21 12V7H5V5H2v14h3v-2h14v2h3v-7z"/></svg>
-					</div>
-					<h2 class="service-title">Таможенное оформление и сопровождение ВЭД: юридическая чистота и предсказуемость поставок</h2>
-					<p class="service-description">Обеспечиваем полный комплекс услуг по таможенной очистке грузов и экспертному сопровождению внешнеэкономической деятельности на территории Республики Казахстан и стран ЕАЭС. Гарантируем строгое соблюдение таможенного законодательства, минимизацию рисков простоев и прозрачность всех финансовых расчетов.</p>
-					<ul class="service-features">
-						<li><strong>Экспертиза и подготовка документов:</strong> предварительный правовой и технический аудит внешнеторговых контрактов и товаросопроводительной документации.</li>
-						<li><strong>Таможенное декларирование (ДТ, транзит):</strong> профессиональная классификация товаров по ТН ВЭД и оперативное оформление всех таможенных процедур.</li>
-						<li><strong>Расчет и администрирование платежей:</strong> точный расчет таможенных пошлин, сборов и налогов с контролем их корректного списания.</li>
-						<li><strong>Нетарифное регулирование:</strong> содействие в получении сертификатов соответствия, лицензий, разрешений и проведении таможенных экспертиз.</li>
-						<li><strong>Представительство в таможенных органах:</strong> комплексная защита интересов декларанта при проведении таможенного контроля и досмотров.</li>
-						<li><strong>Консалтинг в сфере ВЭД:</strong> профессиональные консультации по вопросам таможенного права, валютного контроля и оптимизации логистических цепочек.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="warehouse">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
-					</div>
-					<h2 class="service-title">Складские и терминальные услуги: эффективное управление товарными потоками</h2>
-					<p class="service-description">Обеспечиваем полный спектр услуг по терминальной обработке и ответственному хранению грузов на железнодорожных станциях, в портах и на современных логистических комплексах. Интегрируем складские операции в вашу общую цепь поставок для бесперебойного снабжения клиентов и торговых точек.</p>
-					<ul class="service-features">
-						<li><strong>Ответственное хранение (классы А и Б):</strong> размещение товарных партий на оснащенных складских комплексах с соблюдением требований безопасности и температурного режима.</li>
-						<li><strong>Комплектация и сборка заказов:</strong> профессиональная обработка заявок, подбор и формирование отправок в соответствии с регламентами клиента.</li>
-						<li><strong>Кросс-докинг и перевалка грузов:</strong> оперативная перегрузка товаров между различными видами транспорта без размещения в зону долговременного хранения.</li>
-						<li><strong>Складская обработка и упаковка:</strong> нанесение маркировки, переупаковка, паллетирование и защитная обвязка грузов.</li>
-						<li><strong>Автоматизированный WMS-учет:</strong> точный адресный учет товаров, контроль сроков годности и проведение плановых инвентаризаций.</li>
-						<li><strong>Распределительная логистика (Last Mile):</strong> организация финального этапа доставки укомплектованных партий до конечных получателей.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="insurance">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-					</div>
-					<h2 class="service-title">Страхование грузов и ответственности: комплексная защита коммерческих рисков</h2>
-					<p class="service-description">Обеспечиваем надежное страховое сопровождение грузоперевозок на всем маршруте следования. Работаем с ведущими страховыми компаниями, гарантируя прозрачные условия договоров, оперативный выпуск полисов и профессиональную поддержку при урегулировании убытков.</p>
-					<ul class="service-features">
-						<li><strong>Программы «All Risks» («С ответственностью за все риски») и «Named Perils»:</strong> выбор оптимального объема страхового покрытия в соответствии с требованиями контракта и спецификой груза.</li>
-						<li><strong>Международное и внутреннее покрытие:</strong> защита товарных партий при перевозках по территории Республики Казахстан, стран ЕАЭС и международным коридорам.</li>
-						<li><strong>Оформление полиса за 15 минут:</strong> отлаженный электронный документооборот позволяет застраховать груз непосредственно перед отправкой.</li>
-						<li><strong>Круглосуточная поддержка при страховых событиях:</strong> оперативное консультирование, помощь в фиксации ущерба и сопровождение выплатного дела.</li>
-						<li><strong>Страхование ответственности перевозчика и экспедитора:</strong> комплексная минимизация рисков при реализации сложных логистических проектов.</li>
-						<li><strong>Индивидуальные условия для постоянных партнеров:</strong> гибкая система тарификации и оформление генеральных страховых полисов для регулярных грузопотоков.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Рассчитать стоимость <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
+	<section class="section" id="rail">
+		<div class="container split">
+			<h2>Железнодорожные перевозки</h2>
+			<div class="prose">
+				<p>Основное наше направление. Перевозим по Казахстану, в Россию, Китай и страны Средней Азии.</p>
+				<ul class="dash-list">
+					<li>подбор и подача вагонов: зерновозы, полувагоны, крытые, фитинговые платформы;</li>
+					<li>разработка и согласование схем погрузки и крепления;</li>
+					<li>оформление накладных, работа со станциями и пограничными переходами;</li>
+					<li>информация о дислокации вагонов и ожидаемом прибытии.</li>
+				</ul>
 			</div>
 		</div>
 	</section>
 
-	<!-- Additional Services -->
-	<section class="additional-services" aria-labelledby="additional-title">
-		<div class="container">
-			<header class="section-header">
-				<h2 id="additional-title" class="section-title">Дополнительные направления</h2>
-				<p class="section-subtitle">Специализированные логистические решения для корпоративного сектора</p>
-				<p class="section-description-main">Обеспечиваем реализацию узкоспециализированных задач в рамках сложных цепей поставок. Предоставляем необходимый подвижной состав, организуем терминальную обработку, локальный развоз и международный транзит в строгом соответствии с регламентами и договорными обязательствами.</p>
-			</header>
-
-			<div class="services-grid">
-				<article class="service-card" id="rolling-stock">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="16" r="2"/><circle cx="16" cy="16" r="2"/></svg>
-					</div>
-					<h3 class="service-title">Различный подвижной состав</h3>
-					<p class="service-description">Обеспечиваем подачу технически исправного и сертифицированного подвижного состава под специфические требования груза и проектные объемы.</p>
-					<ul class="service-features">
-						<li><strong>Железнодорожный подвижной состав:</strong> зерновозы, полувагоны и фитинговые платформы (контейнеровозы).</li>
-						<li><strong>Автомобильный парк грузоподъемностью от 1,5 до 20 тонн:</strong> транспортные средства для городских, региональных и магистральных перевозок.</li>
-						<li><strong>Специализированная техника:</strong> низкорамные тралы и усиленные платформы для перевозки негабаритных и тяжеловесных грузов.</li>
-						<li><strong>Инженерный подбор транспорта:</strong> расчет оптимальной конфигурации подвижного состава под габариты, вес и условия транспортировки партии.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="terminal">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
-					</div>
-					<h3 class="service-title">Терминальные услуги</h3>
-					<p class="service-description">Выполняем полный комплекс операций по терминальной обработке грузов на железнодорожных станциях и в морских портах с соблюдением норм безопасности и учета.</p>
-					<ul class="service-features">
-						<li><strong>Прием и выдача грузов:</strong> регламентированное проведение погрузочно-разгрузочных и приемо-сдаточных операций.</li>
-						<li><strong>Терминальная обработка и хранение:</strong> размещение партий на оснащенных и охраняемых терминальных площадках.</li>
-						<li><strong>Координация с инфраструктурой:</strong> оперативное взаимодействие со службами станционных и портовых складов для исключения простоев.</li>
-						<li><strong>Инструментальный и визуальный контроль:</strong> весовой контроль, коммерческий осмотр и обязательная фотофиксация состояния груза на каждом этапе.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="local">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20"/></svg>
-					</div>
-					<h3 class="service-title">Местные перевозки (Кокшетау, Байсерке)</h3>
-					<p class="service-description">Организуем локальную транспортную логистику на территории г. Кокшетау, п. Байсерке и прилегающих районов для бесперебойного снабжения объектов и вывоза грузов со станций.</p>
-					<ul class="service-features">
-						<li><strong>Доставка «от двери до двери»:</strong> прямая транспортировка между терминалами, складами и производственными площадками.</li>
-						<li><strong>Оперативная подача автотранспорта:</strong> строгое соблюдение графика подачи машин под погрузку и выгрузку.</li>
-						<li><strong>Работа с любыми объемами:</strong> обслуживание как малых коммерческих партий, так и крупных оптовых грузопотоков.</li>
-						<li><strong>Грузоподъемность до 20 тонн:</strong> предоставление автотранспорта соответствующего тоннажа под конкретную заявку.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="international">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-					</div>
-					<h3 class="service-title">Международные маршруты</h3>
-					<p class="service-description">Осуществляем организацию международных и транзитных перевозок по ключевым евразийским направлениям: Китай — РФ / Европа / Узбекистан, а также Казахстан — Китай / Россия / Турция / Афганистан и др.</p>
-					<ul class="service-features">
-						<li><strong>Железнодорожные и автомобильные перевозки в сообщении с КНР:</strong> регулярные экспортно-импортные отправки с сопровождением на пограничных переходах.</li>
-						<li><strong>Эвакуация (возврат) контейнеров в Китай и Турцию:</strong> организация своевременного возврата порожнего контейнерного оборудования в стоки собственников.</li>
-						<li><strong>Маршрутизация по странам СНГ и ближнему зарубежью:</strong> разработка оптимальных транзитных коридоров с учетом пропускной способности инфраструктуры.</li>
-						<li><strong>Мультимодальные схемы через порты:</strong> интеграция морского, железнодорожного и автомобильного транспорта в единую цепь поставок.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
-
-				<article class="service-card" id="container-ops">
-					<div class="service-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-					</div>
-					<h3 class="service-title">Выдача и прием контейнеров</h3>
-					<p class="service-description">Обеспечиваем регламентированное проведение контейнерных операций на станциях и терминалах с полным документальным и техническим контролем.</p>
-					<ul class="service-features">
-						<li><strong>Документальное оформление:</strong> подготовка и закрытие полного пакета перевозочных и приемо-сдаточных документов.</li>
-						<li><strong>Инспекция технического состояния (OS/DR):</strong> проведение осмотра и фиксация состояния контейнера при приеме и сдаче для защиты интересов грузовладельца.</li>
-						<li><strong>Комплексное сопровождение:</strong> диспетчерский контроль на всех этапах перемещения и обработки контейнерного оборудования.</li>
-						<li><strong>Взаимодействие с линиями и терминалами:</strong> урегулирование операционных вопросов с собственниками контейнеров и терминальными операторами.</li>
-					</ul>
-					<a href={url('ru/contacts')} class="service-link">Узнать детали <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-				</article>
+	<section class="section" id="truck">
+		<div class="container split">
+			<h2>Автоперевозки</h2>
+			<div class="prose">
+				<p>Машины от 1,5 до 20 тонн: тенты, борта, при необходимости рефрижераторы и тралы для негабарита.</p>
+				<ul class="dash-list">
+					<li>местные перевозки по Кокшетау и Байсерке, вывоз грузов со станций;</li>
+					<li>междугородние и международные рейсы;</li>
+					<li>целая машина или догруз (сборный груз);</li>
+					<li>доставка от склада отправителя до склада получателя.</li>
+				</ul>
 			</div>
 		</div>
 	</section>
 
-	<!-- CTA -->
-	<section class="cta-section" aria-labelledby="cta-title">
-		<div class="container">
-			<div class="cta-content">
-				<h2 id="cta-title" class="cta-title">Требуется индивидуальное логистическое решение?</h2>
-				<p class="cta-description">Проектируем комплексные цепи поставок под нестандартные требования, проектные объемы и особые условия перевозки. Направьте запрос — профильный специалист свяжется с вами в течение 15 минут для детального анализа задачи и подготовки коммерческого предложения.</p>
-				<a href={url('ru/contacts')} class="btn btn-primary btn-lg">Получить консультацию</a>
+	<section class="section" id="container">
+		<div class="container split">
+			<h2>Контейнеры</h2>
+			<div class="prose">
+				<p>Отправки в 20- и 40-футовых контейнерах по железной дороге, автотранспортом и в смешанном сообщении.</p>
+				<ul class="dash-list">
+					<li>обычные, высокие (High Cube) и с открытым верхом (Open Top);</li>
+					<li>перевозки в сообщении с Китаем;</li>
+					<li>выдача и приём контейнеров на станциях и терминалах, осмотр и фотофиксация состояния;</li>
+					<li>возврат порожних контейнеров собственникам, в том числе в Китай и Турцию.</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section class="section" id="customs">
+		<div class="container split">
+			<h2>Таможенное оформление</h2>
+			<div class="prose">
+				<ul class="dash-list">
+					<li>проверка контракта и документов до отправки;</li>
+					<li>декларирование, транзит, подбор кода ТН ВЭД;</li>
+					<li>расчёт пошлин, налогов и сборов;</li>
+					<li>помощь с сертификатами, разрешениями и лицензиями;</li>
+					<li>присутствие при таможенном досмотре.</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section class="section" id="warehouse">
+		<div class="container split">
+			<h2>Склад и перевалка</h2>
+			<div class="prose">
+				<ul class="dash-list">
+					<li>погрузка и выгрузка на станциях, приём и выдача грузов;</li>
+					<li>перевалка с вагона на машину и обратно;</li>
+					<li>хранение на охраняемых площадках;</li>
+					<li>маркировка, переупаковка, паллетирование;</li>
+					<li>взвешивание и коммерческий осмотр.</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section class="section" id="insurance">
+		<div class="container split">
+			<h2>Страхование груза</h2>
+			<div class="prose">
+				<p>По вашему запросу застрахуем груз на время перевозки. Стоимость полиса укажем в расчёте отдельной строкой.</p>
+			</div>
+		</div>
+	</section>
+
+	<section class="section section--paper">
+		<div class="container split">
+			<h2>Нужен расчёт?</h2>
+			<div class="prose">
+				<p>Позвоните <a href="tel:+77052321116">+7 705 232 1116</a>, напишите в <a href="https://wa.me/77052321116">WhatsApp</a> или оставьте заявку.</p>
+				<p><a href={url('ru/contacts')} class="btn btn-primary">Оставить заявку</a></p>
 			</div>
 		</div>
 	</section>
 </Layout>
-
-<style>
-	/* Page Header */
-	.page-header {
-		background: var(--primary-color);
-		color: var(--bg-white);
-		padding: 4rem 0;
-		position: relative;
-		overflow: hidden;
-	}
-
-	.page-header::before {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background:
-			radial-gradient(ellipse 60% 50% at 50% 0%, rgba(226, 135, 67, 0.15) 0%, transparent 70%),
-			url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
-		opacity: 0.1;
-	}
-
-	.breadcrumb {
-		margin-bottom: 1.5rem;
-	}
-
-	.breadcrumb ol {
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		list-style: none;
-		padding: 0;
-		margin: 0;
-		font-size: 0.9375rem;
-		flex-wrap: wrap;
-	}
-
-	.breadcrumb a {
-		color: rgba(255,255,255,0.7);
-		text-decoration: none;
-		transition: color var(--transition-fast);
-	}
-
-	.breadcrumb a:hover { color: var(--accent-color); }
-
-	.breadcrumb li::after {
-		content: '/';
-		color: rgba(255,255,255,0.4);
-		margin-left: 0.5rem;
-	}
-
-	.breadcrumb li:last-child::after { display: none; }
-
-	.breadcrumb li[aria-current="page"] {
-		color: var(--bg-white);
-		font-weight: 500;
-	}
-
-	.page-title {
-		font-size: clamp(2rem, 4vw, 3rem);
-		font-weight: 800;
-		margin: 0 0 1rem;
-		letter-spacing: -0.02em;
-		line-height: 1.2;
-	}
-
-	.page-subtitle {
-		font-size: 1.125rem;
-		color: rgba(255,255,255,0.8);
-		margin: 0;
-		max-width: 700px;
-		line-height: 1.7;
-	}
-
-	/* Services List */
-	.services-list { padding: 5rem 0; background: var(--bg-white); }
-
-	.services-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-		gap: 1.5rem;
-	}
-
-	.service-card {
-		background: var(--bg-white);
-		border: 1px solid var(--border-color);
-		border-radius: var(--radius-lg);
-		padding: 2.5rem 2rem;
-		transition: all var(--transition-base);
-		position: relative;
-		overflow: hidden;
-		display: flex;
-		flex-direction: column;
-	}
-
-	.service-card::before {
-		content: '';
-		position: absolute;
-		top: 0;
-		left: 0;
-		right: 0;
-		height: 4px;
-		background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
-		transform: scaleX(0);
-		transform-origin: left;
-		transition: transform var(--transition-base);
-	}
-
-	.service-card:hover {
-		border-color: var(--accent-color);
-		box-shadow: var(--shadow-xl);
-		transform: translateY(-4px);
-	}
-
-	.service-card:hover::before { transform: scaleX(1); }
-
-	.service-icon {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		width: 56px;
-		height: 56px;
-		background: linear-gradient(135deg, var(--primary-light), var(--primary-color));
-		border-radius: var(--radius-md);
-		color: var(--bg-white);
-		margin-bottom: 1.25rem;
-		transition: background var(--transition-base);
-		flex-shrink: 0;
-	}
-
-	.service-card:hover .service-icon { background: linear-gradient(135deg, var(--accent-color), var(--accent-dark)); }
-
-	.service-title {
-		font-size: 1.375rem;
-		font-weight: 700;
-		color: var(--primary-color);
-		margin: 0 0 0.75rem;
-		letter-spacing: -0.01em;
-	}
-
-	.service-description {
-		color: var(--text-muted);
-		line-height: 1.7;
-		margin: 0 0 1.25rem;
-		font-size: 0.9375rem;
-	}
-
-	.service-features {
-		list-style: none;
-		padding: 0;
-		margin: 0 0 1.5rem;
-	}
-
-	.service-features li {
-		position: relative;
-		padding-left: 1.5rem;
-		margin-bottom: 0.75rem;
-		font-size: 0.875rem;
-		color: var(--text-color);
-		line-height: 1.6;
-	}
-
-	.service-features li::before {
-		content: '';
-		position: absolute;
-		left: 0;
-		top: 0.55rem;
-		width: 6px;
-		height: 6px;
-		background: var(--accent-color);
-		border-radius: 50%;
-	}
-
-	.service-link {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-		color: var(--primary-color);
-		font-weight: 600;
-		text-decoration: none;
-		font-size: 0.9375rem;
-		transition: color var(--transition-fast), gap var(--transition-fast);
-		margin-top: auto;
-		padding-top: 1rem;
-		border-top: 1px solid var(--border-light);
-	}
-
-	.service-link:hover { color: var(--accent-color); gap: 0.75rem; }
-
-	/* Additional Services */
-	.additional-services { background: var(--bg-light); padding: 5rem 0; }
-
-	.section-header {
-		text-align: center;
-		margin-bottom: 3.5rem;
-		max-width: 800px;
-		margin-left: auto;
-		margin-right: auto;
-	}
-
-	.section-title {
-		font-size: clamp(2rem, 3.5vw, 2.5rem);
-		font-weight: 800;
-		color: var(--primary-color);
-		margin: 0 0 0.75rem;
-		letter-spacing: -0.02em;
-	}
-
-	.section-subtitle {
-		font-size: 1.125rem;
-		color: var(--text-muted);
-		margin: 0 0 1rem;
-		line-height: 1.6;
-	}
-
-	.section-description-main {
-		font-size: 1rem;
-		color: var(--text-color);
-		line-height: 1.7;
-		margin: 0;
-	}
-
-	/* CTA Section */
-	.cta-section {
-		background: var(--primary-color);
-		padding: 4rem 0;
-		position: relative;
-		overflow: hidden;
-	}
-
-	.cta-section::before {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background: radial-gradient(ellipse 60% 60% at 80% 20%, rgba(226, 135, 67, 0.15) 0%, transparent 60%);
-		pointer-events: none;
-	}
-
-	.cta-content {
-		position: relative;
-		z-index: 1;
-		text-align: center;
-		max-width: 700px;
-		margin: 0 auto;
-	}
-
-	.cta-title {
-		font-size: clamp(1.75rem, 3vw, 2.25rem);
-		font-weight: 800;
-		color: var(--bg-white);
-		margin: 0 0 1rem;
-		letter-spacing: -0.02em;
-		line-height: 1.2;
-	}
-
-	.cta-description {
-		font-size: 1.125rem;
-		color: rgba(255,255,255,0.8);
-		line-height: 1.7;
-		margin: 0 0 2rem;
-	}
-
-	/* Mobile */
-	@media (max-width: 768px) {
-		.page-header { padding: 3rem 0; }
-		.services-list, .additional-services { padding: 3.5rem 0; }
-		.services-grid { grid-template-columns: 1fr; gap: 1rem; }
-		.service-card { padding: 1.5rem; }
-		.cta-section { padding: 3rem 0; }
-	}
-
-	@media (max-width: 480px) {
-		.page-title { font-size: 1.75rem; }
-		.service-card { padding: 1.25rem; }
-		.service-icon { width: 48px; height: 48px; }
-		.breadcrumb { font-size: 0.875rem; }
-	}
-</style>

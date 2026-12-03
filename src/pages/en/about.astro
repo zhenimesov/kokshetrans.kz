@@ -3,750 +3,86 @@ import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 ---
 
-<Layout title="About Us — Kokshe Trans Logistics" lang="en" description="Kokshe Trans Logistics LLP — a transport and logistics company based in Kokshetau: our mission, values, approach and advantages.">
-	<!-- Page Header -->
+<Layout title="About — Kokshe Trans Logistics" lang="en" description="Kokshe Trans Logistics LLP is a freight forwarder based in Kokshetau, Kazakhstan, operating since 2024. Company details.">
 	<header class="page-header" aria-labelledby="page-title">
 		<div class="container">
 			<nav class="breadcrumb" aria-label="Breadcrumb">
 				<ol>
 					<li><a href={url('en')}>Home</a></li>
-					<li aria-current="page">About Us</li>
+					<li aria-current="page">About</li>
 				</ol>
 			</nav>
-			<h1 id="page-title" class="page-title">About Us</h1>
-			<p class="page-subtitle">Kokshe Trans Logistics LLP — a reliable partner in transport and logistics services in Kazakhstan and beyond</p>
+			<h1 id="page-title" class="page-title">About us</h1>
+			<p class="page-subtitle">Kokshe Trans Logistics LLP has been operating since 2024. Our office is in Kokshetau.</p>
 		</div>
 	</header>
 
-	<!-- Company Intro -->
-	<section class="company-intro" aria-labelledby="intro-title">
-		<div class="container">
-			<div class="intro-grid">
-				<div class="intro-content">
-					<h2 id="intro-title" class="section-title-left">Who we are</h2>
-					<div class="intro-text">
-						<p>Kokshe Trans Logistics LLP is a fast-growing transport and logistics company founded in 2024 in Kokshetau. Since then we have proven ourselves a reliable partner for businesses of any size — from small enterprises to large holdings.</p>
-						<p>Our mission is to keep cargo moving without interruption, optimise our clients' supply chains and create value through expertise, technology and a personal approach.</p>
-						<p>We specialise in international and domestic transport, customs clearance, warehouse logistics and end-to-end supply chain management.</p>
-					</div>
-					<div class="intro-highlights">
-						<div class="highlight">
-							<span class="highlight-number">2024</span>
-							<span class="highlight-label">Founded</span>
-						</div>
-						<div class="highlight">
-							<span class="highlight-number">500+</span>
-							<span class="highlight-label">Completed projects</span>
-						</div>
-						<div class="highlight">
-							<span class="highlight-number">50+</span>
-							<span class="highlight-label">Regular clients</span>
-						</div>
-						<div class="highlight">
-							<span class="highlight-number">15</span>
-							<span class="highlight-label">Countries served</span>
-						</div>
-					</div>
-				</div>
-				<div class="intro-image" aria-hidden="true">
-					<div class="image-wrapper">
-						<img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
-					</div>
-				</div>
+	<section class="section">
+		<div class="container split">
+			<h2>Who we are</h2>
+			<div class="prose">
+				<p>We are a freight forwarder. We arrange rail and road shipments and handle documents and customs, across Kazakhstan and to Russia, China and Central Asia.</p>
+				<p>We take both small one-off shipments and regular contract volumes. Each client works with one manager, who prices the job, deals with the station and the carrier, and tells you where your cargo is.</p>
+				<p>We work under contract and provide closing documents for every shipment.</p>
 			</div>
 		</div>
 	</section>
 
-	<!-- Mission & Values -->
-	<section class="mission-values" aria-labelledby="values-title">
-		<div class="container">
-			<header class="section-header">
-				<h2 id="values-title" class="section-title">Mission and values</h2>
-				<p class="section-subtitle">The principles that guide our work every day</p>
-			</header>
-			<div class="values-grid">
-				<article class="value-card">
-					<div class="value-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+	<section class="section">
+		<div class="container split">
+			<h2>How a shipment works</h2>
+			<ol class="rows steps">
+				<li>
+					<span class="num">1</span>
+					<div>
+						<h3>Request</h3>
+						<p>You tell us what the cargo is, where it goes and when.</p>
 					</div>
-					<h3 class="value-title">Reliability</h3>
-					<p class="value-description">We meet our commitments on time. Cargo arrives intact and safe, and paperwork is done without errors or delays.</p>
-				</article>
-				<article class="value-card">
-					<div class="value-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+				</li>
+				<li>
+					<span class="num">2</span>
+					<div>
+						<h3>Quote</h3>
+						<p>We send the rate and transit time. If there are options, for example rail or road, we price both.</p>
 					</div>
-					<h3 class="value-title">Speed</h3>
-					<p class="value-description">We respond quickly, choose optimal routes and minimise transit time.</p>
-				</article>
-				<article class="value-card">
-					<div class="value-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+				</li>
+				<li>
+					<span class="num">3</span>
+					<div>
+						<h3>Contract and dispatch</h3>
+						<p>We sign the contract, provide transport and prepare the paperwork.</p>
 					</div>
-					<h3 class="value-title">Partnership</h3>
-					<p class="value-description">We build long-term relationships with clients. Your success is our success. A dedicated manager at every stage.</p>
-				</article>
-				<article class="value-card">
-					<div class="value-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+				</li>
+				<li>
+					<span class="num">4</span>
+					<div>
+						<h3>In transit and after</h3>
+						<p>We keep you updated on the cargo's location and send closing documents after delivery.</p>
 					</div>
-					<h3 class="value-title">Expertise</h3>
-					<p class="value-description">In-depth knowledge of customs law, rail and road freight tariffs, Incoterms and international conventions.</p>
-				</article>
-				<article class="value-card">
-					<div class="value-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-					</div>
-					<h3 class="value-title">Innovation</h3>
-					<p class="value-description">We implement IT tracking solutions and warehouse WMS, and automate paperwork and analytics.</p>
-				</article>
-				<article class="value-card">
-					<div class="value-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L13.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L10.91 8.26L12 2z"/></svg>
-					</div>
-					<h3 class="value-title">Quality</h3>
-					<p class="value-description">Continuous quality control at every stage — from the request to confirmation of receipt by the consignee.</p>
-				</article>
-			</div>
+				</li>
+			</ol>
 		</div>
 	</section>
 
-	<!-- Key Stats -->
-	<section class="key-stats" aria-label="Company in numbers">
-		<div class="container">
-			<div class="stats-grid">
-				<article class="stat-card">
-					<div class="stat-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 15h18M3 9h18M5 3v18M19 3v18"/></svg>
-					</div>
-					<div class="stat-content">
-						<div class="stat-number" data-target="1200">1 200</div>
-						<div class="stat-label">Containers per year</div>
-					</div>
-				</article>
-				<article class="stat-card">
-					<div class="stat-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-					</div>
-					<div class="stat-content">
-						<div class="stat-number" data-target="15">15</div>
-						<div class="stat-label">Countries served</div>
-					</div>
-				</article>
-				<article class="stat-card">
-					<svg class="stat-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v7"/><path d="M3 13h18"/><path d="M5 13v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V13"/></svg>
-					<div class="stat-content">
-						<div class="stat-number" data-target="12000">12 000</div>
-						<div class="stat-label">Tonnes of cargo per year</div>
-					</div>
-				</article>
-				<article class="stat-card">
-					<div class="stat-icon" aria-hidden="true">
-						<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-					</div>
-					<div class="stat-content">
-						<div class="stat-number" data-target="98">98</div>
-						<div class="stat-label">% on-time delivery</div>
-					</div>
-				</article>
-			</div>
-		</div>
-	</section>
-
-	<!-- Team & Approach -->
-	<section class="team-approach" aria-labelledby="team-title">
-		<div class="container">
-			<div class="approach-grid">
-				<div class="approach-content">
-					<h2 id="team-title" class="section-title-left">Our approach</h2>
-					<div class="approach-text">
-						<p>We understand that logistics is more than moving cargo from A to B. It is a complex process that requires coordinating many parties, knowing the law and handling the unexpected.</p>
-						<p><strong>Our team</strong> is made up of experts with experience at major terminals, in customs, on the railway and in international transport. Each client is assigned a dedicated manager who runs the project from the request to the closing documents.</p>
-						<p><strong>Technology:</strong> we use our own CRM system for order management, GPS tracking of vehicles, integration with railway tracking systems and electronic document management.</p>
-						<p><strong>Transparency:</strong> your dedicated manager provides up-to-date shipment status, document scans and reports at any time.</p>
-					</div>
-					<ul class="approach-list">
-						<li>
-							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-							Dedicated manager 24/7
-						</li>
-						<li>
-							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-							Real-time cargo tracking
-						</li>
-						<li>
-							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-							Transparent pricing with no hidden fees
-						</li>
-						<li>
-							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-							Insurance for every shipment
-						</li>
-						<li>
-							<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-							Contracts with VAT
-						</li>
-					</ul>
-				</div>
-				<div class="approach-image" aria-hidden="true">
-					<div class="image-wrapper">
-						<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="" loading="lazy">
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- Certifications / Partners -->
-	<section class="certifications" aria-labelledby="cert-title">
-		<div class="container">
-			<header class="section-header">
-				<h2 id="cert-title" class="section-title">Our advantages</h2>
-				<p class="section-subtitle">Why market leaders trust us</p>
-			</header>
-			<div class="cert-grid">
-				<div class="cert-item">
-					<div class="cert-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-					</div>
-					<h3>Licences and permits</h3>
-					<p>A full set of documents for transport and forwarding in Kazakhstan and internationally</p>
-				</div>
-				<div class="cert-item">
-					<div class="cert-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-					</div>
-					<h3>Insurance protection</h3>
-					<p>Carrier liability policies and All Risks cargo insurance with reliable partner insurers</p>
-				</div>
-				<div class="cert-item">
-					<div class="cert-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-					</div>
-					<h3>Own fleet</h3>
-					<p>Our own rolling stock and long-term contracts with trusted carriers</p>
-				</div>
-				<div class="cert-item">
-					<div class="cert-icon" aria-hidden="true">
-						<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-					</div>
-					<h3>Warehouse infrastructure</h3>
-					<p>Access to class A/B terminals and warehouses in Kokshetau, Astana, Almaty and at the Russian and Chinese borders</p>
-				</div>
-			</div>
-		</div>
-	</section>
-
-	<!-- CTA -->
-	<section class="cta-section" aria-labelledby="cta-title">
-		<div class="container">
-			<div class="cta-content">
-				<h2 id="cta-title" class="cta-title">Want to become our partner?</h2>
-				<p class="cta-description">We'll discuss your needs and offer the best logistics solution. A dedicated manager will contact you within 15 minutes.</p>
-				<a href={url('en/contacts')} class="btn btn-primary btn-lg">Start working together</a>
-			</div>
+	<section class="section section--paper">
+		<div class="container split">
+			<h2>Company details</h2>
+			<dl class="facts">
+				<dt>Name</dt>
+				<dd>Kokshe Trans Logistics LLP</dd>
+				<dt>BIN</dt>
+				<dd class="mono">240540001545</dd>
+				<dt>Address</dt>
+				<dd>18 Syzdykov St., Kokshetau, 020000, Republic of Kazakhstan</dd>
+				<dt>Phone</dt>
+				<dd><a href="tel:+77052321116">+7 705 232 1116</a></dd>
+				<dt>Email</dt>
+				<dd><a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a></dd>
+			</dl>
 		</div>
 	</section>
 </Layout>
 
 <style>
-	/* Page Header */
-	.page-header {
-		background: var(--primary-color);
-		color: var(--bg-white);
-		padding: 4rem 0;
-		position: relative;
-		overflow: hidden;
-	}
-
-	.page-header::before {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background:
-			radial-gradient(ellipse 60% 50% at 50% 0%, rgba(226, 135, 67, 0.15) 0%, transparent 70%),
-			url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
-		opacity: 0.1;
-	}
-
-	.breadcrumb {
-		margin-bottom: 1.5rem;
-	}
-
-	.breadcrumb ol {
-		display: flex;
-		align-items: center;
-		gap: 0.5rem;
-		list-style: none;
-		padding: 0;
-		margin: 0;
-		font-size: 0.9375rem;
-		flex-wrap: wrap;
-	}
-
-	.breadcrumb a {
-		color: rgba(255,255,255,0.7);
-		text-decoration: none;
-		transition: color var(--transition-fast);
-	}
-
-	.breadcrumb a:hover { color: var(--accent-color); }
-
-	.breadcrumb li::after {
-		content: '/';
-		color: rgba(255,255,255,0.4);
-		margin-left: 0.5rem;
-	}
-
-	.breadcrumb li:last-child::after { display: none; }
-
-	.breadcrumb li[aria-current="page"] {
-		color: var(--bg-white);
-		font-weight: 500;
-	}
-
-	.page-title {
-		font-size: clamp(2rem, 4vw, 3rem);
-		font-weight: 800;
-		margin: 0 0 1rem;
-		letter-spacing: -0.02em;
-		line-height: 1.2;
-	}
-
-	.page-subtitle {
-		font-size: 1.125rem;
-		color: rgba(255,255,255,0.8);
-		margin: 0;
-		max-width: 700px;
-		line-height: 1.7;
-	}
-
-	/* Company Intro */
-	.company-intro { padding: 5rem 0; background: var(--bg-white); }
-
-	.intro-grid {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-		gap: 3rem;
-		align-items: start;
-	}
-
-	.section-title-left {
-		font-size: clamp(1.75rem, 3vw, 2.25rem);
-		font-weight: 800;
-		color: var(--primary-color);
-		margin: 0 0 1.5rem;
-		letter-spacing: -0.02em;
-		line-height: 1.3;
-	}
-
-	.intro-text {
-		margin-bottom: 2rem;
-	}
-
-	.intro-text p {
-		color: var(--text-color);
-		line-height: 1.8;
-		margin: 0 0 1rem;
-		font-size: 1.0625rem;
-	}
-
-	.intro-text p:last-child { margin-bottom: 0; }
-
-	.intro-text strong { color: var(--primary-color); }
-
-	.intro-highlights {
-		display: grid;
-		grid-template-columns: repeat(2, 1fr);
-		gap: 1.5rem;
-	}
-
-	.highlight {
-		padding: 1.5rem;
-		background: var(--bg-light);
-		border-radius: var(--radius-md);
-		border: 1px solid var(--border-color);
-		text-align: center;
-		transition: all var(--transition-base);
-	}
-
-	.highlight:hover {
-		border-color: var(--accent-color);
-		box-shadow: var(--shadow-md);
-	}
-
-	.highlight-number {
-		display: block;
-		font-size: 2.5rem;
-		font-weight: 800;
-		color: var(--accent-color);
-		line-height: 1;
-		margin-bottom: 0.25rem;
-	}
-
-	.highlight-label {
-		font-size: 0.875rem;
-		color: var(--text-muted);
-		font-weight: 500;
-	}
-
-	.intro-image .image-wrapper {
-		border-radius: var(--radius-lg);
-		overflow: hidden;
-		box-shadow: var(--shadow-xl);
-	}
-
-	.intro-image img {
-		width: 100%;
-		height: 100%;
-		min-height: 400px;
-		object-fit: cover;
-		display: block;
-	}
-
-	/* Mission & Values */
-	.mission-values { background: var(--bg-light); padding: 5rem 0; }
-
-	.section-header { text-align: center; margin-bottom: 3.5rem; }
-
-	.section-title {
-		font-size: clamp(2rem, 3.5vw, 2.5rem);
-		font-weight: 800;
-		color: var(--primary-color);
-		margin: 0 0 0.75rem;
-		letter-spacing: -0.02em;
-	}
-
-	.section-subtitle {
-		font-size: 1.125rem;
-		color: var(--text-muted);
-		margin: 0 auto 1.5rem;
-		max-width: 600px;
-		line-height: 1.6;
-	}
-
-	.values-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-		gap: 1.5rem;
-	}
-
-	.value-card {
-		background: var(--bg-white);
-		border: 1px solid var(--border-color);
-		border-radius: var(--radius-lg);
-		padding: 2rem;
-		transition: all var(--transition-base);
-		text-align: center;
-	}
-
-	.value-card:hover {
-		border-color: var(--accent-color);
-		box-shadow: var(--shadow-lg);
-		transform: translateY(-4px);
-	}
-
-	.value-icon {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		width: 64px;
-		height: 64px;
-		background: linear-gradient(135deg, var(--primary-light), var(--primary-color));
-		border-radius: var(--radius-md);
-		color: var(--bg-white);
-		margin-bottom: 1.25rem;
-		transition: background var(--transition-base);
-	}
-
-	.value-card:hover .value-icon { background: linear-gradient(135deg, var(--accent-color), var(--accent-dark)); }
-
-	.value-title {
-		font-size: 1.25rem;
-		font-weight: 700;
-		color: var(--primary-color);
-		margin: 0 0 0.75rem;
-	}
-
-	.value-description {
-		color: var(--text-muted);
-		line-height: 1.6;
-		margin: 0;
-		font-size: 0.9375rem;
-	}
-
-	/* Key Stats */
-	.key-stats {
-		background: var(--primary-color);
-		padding: 4rem 0;
-		position: relative;
-		overflow: hidden;
-	}
-
-	.key-stats::before {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background: radial-gradient(ellipse 60% 60% at 80% 20%, rgba(226, 135, 67, 0.15) 0%, transparent 60%);
-		pointer-events: none;
-	}
-
-	.stats-grid {
-		display: grid;
-		grid-template-columns: repeat(4, 1fr);
-		gap: 2rem;
-		position: relative;
-		z-index: 1;
-	}
-
-	.stat-card {
-		display: flex;
-		align-items: center;
-		gap: 1rem;
-		background: rgba(255,255,255,0.05);
-		border: 1px solid rgba(255,255,255,0.1);
-		border-radius: var(--radius-lg);
-		padding: 2rem 1.5rem;
-		text-align: left;
-		transition: all var(--transition-base);
-	}
-
-	.stat-card:hover {
-		background: rgba(255,255,255,0.08);
-		border-color: rgba(226, 135, 67, 0.3);
-	}
-
-	.stat-icon {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		width: 56px;
-		height: 56px;
-		background: rgba(226, 135, 67, 0.2);
-		border-radius: var(--radius-md);
-		color: var(--accent-color);
-		flex-shrink: 0;
-	}
-
-	.stat-content { flex: 1; }
-
-	.stat-number {
-		font-size: 2.5rem;
-		font-weight: 800;
-		color: var(--bg-white);
-		line-height: 1;
-		margin-bottom: 0.25rem;
-		letter-spacing: -0.02em;
-	}
-
-	.stat-label {
-		font-size: 0.9375rem;
-		color: rgba(255,255,255,0.7);
-		font-weight: 500;
-	}
-
-	/* Team & Approach */
-	.team-approach { padding: 5rem 0; background: var(--bg-white); }
-
-	.approach-grid {
-		display: grid;
-		grid-template-columns: 1fr 1fr;
-		gap: 3rem;
-		align-items: start;
-	}
-
-	.approach-text p {
-		color: var(--text-color);
-		line-height: 1.8;
-		margin: 0 0 1rem;
-		font-size: 1.0625rem;
-	}
-
-	.approach-text p:last-child { margin-bottom: 1.5rem; }
-
-	.approach-list {
-		list-style: none;
-		padding: 0;
-		margin: 0;
-	}
-
-	.approach-list li {
-		display: flex;
-		align-items: flex-start;
-		gap: 0.75rem;
-		padding: 0.75rem 0;
-		color: var(--text-color);
-		font-size: 1rem;
-		border-bottom: 1px solid var(--border-light);
-	}
-
-	.approach-list li:last-child { border-bottom: none; }
-
-	.approach-list svg {
-		color: var(--accent-color);
-		flex-shrink: 0;
-		margin-top: 0.125rem;
-	}
-
-	.approach-image .image-wrapper {
-		border-radius: var(--radius-lg);
-		overflow: hidden;
-		box-shadow: var(--shadow-xl);
-	}
-
-	.approach-image img {
-		width: 100%;
-		height: 100%;
-		min-height: 400px;
-		object-fit: cover;
-		display: block;
-	}
-
-	/* Certifications */
-	.certifications { background: var(--bg-light); padding: 5rem 0; }
-
-	.cert-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-		gap: 1.5rem;
-	}
-
-	.cert-item {
-		background: var(--bg-white);
-		border: 1px solid var(--border-color);
-		border-radius: var(--radius-lg);
-		padding: 2rem;
-		text-align: center;
-		transition: all var(--transition-base);
-	}
-
-	.cert-item:hover {
-		border-color: var(--accent-color);
-		box-shadow: var(--shadow-lg);
-		transform: translateY(-4px);
-	}
-
-	.cert-icon {
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		width: 64px;
-		height: 64px;
-		background: linear-gradient(135deg, var(--primary-light), var(--primary-color));
-		border-radius: var(--radius-md);
-		color: var(--bg-white);
-		margin-bottom: 1.25rem;
-		transition: background var(--transition-base);
-	}
-
-	.cert-item:hover .cert-icon { background: linear-gradient(135deg, var(--accent-color), var(--accent-dark)); }
-
-	.cert-item h3 {
-		font-size: 1.25rem;
-		font-weight: 700;
-		color: var(--primary-color);
-		margin: 0 0 0.75rem;
-	}
-
-	.cert-item p {
-		color: var(--text-muted);
-		line-height: 1.6;
-		margin: 0;
-		font-size: 0.9375rem;
-	}
-
-	/* CTA Section */
-	.cta-section {
-		background: var(--primary-color);
-		padding: 4rem 0;
-		position: relative;
-		overflow: hidden;
-	}
-
-	.cta-section::before {
-		content: '';
-		position: absolute;
-		inset: 0;
-		background: radial-gradient(ellipse 60% 60% at 80% 20%, rgba(226, 135, 67, 0.15) 0%, transparent 60%);
-		pointer-events: none;
-	}
-
-	.cta-content {
-		position: relative;
-		z-index: 1;
-		text-align: center;
-		max-width: 700px;
-		margin: 0 auto;
-	}
-
-	.cta-title {
-		font-size: clamp(1.75rem, 3vw, 2.25rem);
-		font-weight: 800;
-		color: var(--bg-white);
-		margin: 0 0 1rem;
-		letter-spacing: -0.02em;
-		line-height: 1.2;
-	}
-
-	.cta-description {
-		font-size: 1.125rem;
-		color: rgba(255,255,255,0.8);
-		line-height: 1.7;
-		margin: 0 0 2rem;
-	}
-
-	/* Mobile */
-	@media (max-width: 1024px) {
-		.intro-grid, .approach-grid { grid-template-columns: 1fr; gap: 2rem; }
-		.intro-image .image-wrapper, .approach-image .image-wrapper { max-height: 400px; }
-		.stats-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-	}
-
-	@media (max-width: 768px) {
-		.page-header { padding: 3rem 0; }
-		.company-intro, .mission-values, .team-approach, .certifications { padding: 3.5rem 0; }
-		.intro-highlights { grid-template-columns: 1fr; }
-		.values-grid, .cert-grid { grid-template-columns: 1fr; }
-		.key-stats { padding: 3rem 0; }
-		.stat-card { padding: 1.5rem 1rem; }
-		.stat-number { font-size: 2rem; }
-		.cta-section { padding: 3rem 0; }
-	}
-
-	@media (max-width: 480px) {
-		.page-title { font-size: 1.75rem; }
-		.stats-grid { grid-template-columns: 1fr; }
-		.breadcrumb { font-size: 0.875rem; }
-	}
+	.steps > li { grid-template-columns: 2rem 1fr; }
 </style>
-
-<script>
-	// Counter animation for stats
-	document.addEventListener('DOMContentLoaded', () => {
-		const stats = document.querySelectorAll('.stat-number[data-target]');
-
-		const observer = new IntersectionObserver((entries) => {
-			entries.forEach(entry => {
-				if (entry.isIntersecting) {
-					const el = entry.target;
-					const target = parseInt(el.dataset.target);
-					const duration = 2000;
-					const start = performance.now();
-
-					function animate(now) {
-						const progress = Math.min((now - start) / duration, 1);
-						const eased = 1 - Math.pow(1 - progress, 3);
-						el.textContent = Math.floor(target * eased).toLocaleString('ru-RU');
-						if (progress < 1) requestAnimationFrame(animate);
-						else el.textContent = target.toLocaleString('ru-RU');
-					}
-
-					requestAnimationFrame(animate);
-					observer.unobserve(el);
-				}
-			});
-		}, { threshold: 0.5 });
-
-		stats.forEach(stat => observer.observe(stat));
-	});
-</script>
