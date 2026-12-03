@@ -2,99 +2,112 @@
 import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 import ContactForm from '../../components/ContactForm.astro';
+
+const services = [
+	{ id: 'rail', img: 'rail', title: 'Железнодорожные перевозки', text: 'Подбираем и подаём вагоны, согласуем схему погрузки, оформляем накладные, следим за дислокацией.' },
+	{ id: 'truck', img: 'truck', title: 'Автоперевозки', text: 'По Кокшетау и области, по Казахстану и за границу. Целая машина или догруз.' },
+	{ id: 'container', img: 'container', title: 'Контейнеры', text: 'Отправки в 20- и 40-футовых контейнерах, в том числе в сообщении с Китаем. Выдача, приём, возврат порожних.' },
+	{ id: 'customs', img: 'customs', title: 'Таможенное оформление', text: 'Готовим декларации, считаем пошлины, помогаем с сертификатами и разрешениями.' },
+	{ id: 'warehouse', img: 'warehouse', title: 'Склад и перевалка', text: 'Хранение, перегрузка с вагона на машину и обратно, маркировка, паллетирование.' },
+];
+
+const steps = [
+	{ title: 'Заявка', text: 'Вы сообщаете, что за груз, откуда и куда, когда отправить.' },
+	{ title: 'Расчёт', text: 'Присылаем ставку и сроки. Если вариантов несколько, считаем оба.' },
+	{ title: 'Договор и отправка', text: 'Подписываем договор, подаём транспорт, оформляем документы.' },
+	{ title: 'В пути и после', text: 'Сообщаем, где груз. После выгрузки передаём закрывающие документы.' },
+];
 ---
 
 <Layout title="Кокше Транс Логистик — грузоперевозки из Кокшетау" lang="ru" description="ТОО «Кокше Транс Логистик», Кокшетау. Железнодорожные перевозки, автоперевозки и контейнеры по Казахстану, в Россию, Китай и Среднюю Азию. Таможенное оформление.">
 
 	<section class="hero">
-		<div class="container hero-grid">
-			<div>
-				<p class="hero-kicker">Экспедиторская компания · Кокшетау</p>
-				<h1 class="hero-title">Перевозим грузы по железной дороге и автотранспортом</h1>
-				<p class="hero-lead">Подаём вагоны и машины, оформляем перевозочные документы и таможню. Работаем по Казахстану, с Россией, Китаем и странами Средней Азии.</p>
-				<div class="hero-actions">
-					<a href="#raschet" class="btn btn-primary">Запросить расчёт</a>
-					<a href="tel:+77052321116" class="hero-phone">+7 705 232 1116</a>
-				</div>
+		<picture class="hero-bg" aria-hidden="true">
+			<source media="(max-width: 800px)" srcset={url('img/hero-sm.webp')} />
+			<img src={url('img/hero.webp')} alt="" fetchpriority="high" />
+		</picture>
+		<div class="container hero-inner">
+			<p class="hero-kicker">Экспедиторская компания · Кокшетау</p>
+			<h1 class="hero-title">Перевозим грузы по железной дороге и автотранспортом</h1>
+			<p class="hero-lead">Подаём вагоны и машины, оформляем перевозочные документы и таможню. Работаем по Казахстану, с Россией, Китаем и странами Средней Азии.</p>
+			<div class="hero-actions">
+				<a href="#raschet" class="btn btn-primary btn-lg">Запросить расчёт</a>
+				<a href="tel:+77052321116" class="hero-phone">+7 705 232 1116</a>
 			</div>
-
-			<dl class="facts hero-facts">
-				<dt>Вагоны</dt>
-				<dd>зерновозы, полувагоны, фитинговые платформы</dd>
-				<dt>Машины</dt>
-				<dd>от 1,5 до 20 т, тенты и борта</dd>
-				<dt>Контейнеры</dt>
-				<dd>20 и 40 футов</dd>
-				<dt>Направления</dt>
-				<dd>Казахстан, Россия, Китай, Узбекистан, Турция</dd>
-				<dt>Офис</dt>
-				<dd>Кокшетау, ул. Сыздыкова, 18</dd>
-			</dl>
 		</div>
 	</section>
 
-	<section class="section">
-		<div class="container split">
-			<div class="split-head">
+	<div class="container">
+		<dl class="facts-bar">
+			<div><dt>Вагоны</dt><dd>зерновозы, полувагоны, фитинговые платформы</dd></div>
+			<div><dt>Машины</dt><dd>от 1,5 до 20 т, тенты и борта</dd></div>
+			<div><dt>Контейнеры</dt><dd>20 и 40 футов</dd></div>
+			<div><dt>Направления</dt><dd>Казахстан, Россия, Китай, Узбекистан, Турция</dd></div>
+		</dl>
+	</div>
+
+	<section class="section services">
+		<div class="container">
+			<div class="section-head">
 				<h2>Чем занимаемся</h2>
-				<p><a href={url('ru/services')}>Подробно об услугах</a></p>
+				<a href={url('ru/services')} class="link-arrow">Все услуги</a>
 			</div>
-			<ol class="rows">
-				<li id="rail">
-					<span class="num">01</span>
-					<div>
-						<h3>Железнодорожные перевозки</h3>
-						<p>Подбираем и подаём вагоны, согласуем схему погрузки, оформляем накладные, следим за дислокацией.</p>
+			<ul class="cards">
+				{services.map((s) => (
+					<li class="card">
+						<a href={url(`ru/services#${s.id}`)}>
+							<img src={url(`img/${s.img}.webp`)} alt="" width="800" height="520" loading="lazy" />
+							<div class="card-body">
+								<h3>{s.title}</h3>
+								<p>{s.text}</p>
+								<span class="link-arrow">Подробнее</span>
+							</div>
+						</a>
+					</li>
+				))}
+				<li class="card card--cta">
+					<div class="card-body">
+						<h3>Не нашли нужное?</h3>
+						<p>Позвоните, расскажите про груз, и мы подскажем, как его лучше отправить.</p>
+						<a href="tel:+77052321116" class="cta-phone">+7 705 232 1116</a>
+						<a href="https://wa.me/77052321116" class="btn btn-light" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
 					</div>
-					<a class="more" href={url('ru/services#rail')}>Подробнее</a>
 				</li>
-				<li id="truck">
-					<span class="num">02</span>
-					<div>
-						<h3>Автоперевозки</h3>
-						<p>По Кокшетау и области, по Казахстану и за границу. Целая машина или догруз.</p>
-					</div>
-					<a class="more" href={url('ru/services#truck')}>Подробнее</a>
-				</li>
-				<li id="container">
-					<span class="num">03</span>
-					<div>
-						<h3>Контейнеры</h3>
-						<p>Отправки в 20- и 40-футовых контейнерах, в том числе в сообщении с Китаем. Выдача, приём, возврат порожних.</p>
-					</div>
-					<a class="more" href={url('ru/services#container')}>Подробнее</a>
-				</li>
-				<li id="customs">
-					<span class="num">04</span>
-					<div>
-						<h3>Таможенное оформление</h3>
-						<p>Готовим декларации, считаем пошлины, помогаем с сертификатами и разрешениями.</p>
-					</div>
-					<a class="more" href={url('ru/services#customs')}>Подробнее</a>
-				</li>
-				<li id="warehouse">
-					<span class="num">05</span>
-					<div>
-						<h3>Склад и перевалка</h3>
-						<p>Хранение, перегрузка с вагона на машину и обратно, маркировка, паллетирование.</p>
-					</div>
-					<a class="more" href={url('ru/services#warehouse')}>Подробнее</a>
-				</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="steps-band">
+		<div class="container">
+			<h2>Как проходит перевозка</h2>
+			<ol class="process">
+				{steps.map((s, i) => (
+					<li>
+						<span class="step-num">{i + 1}</span>
+						<h3>{s.title}</h3>
+						<p>{s.text}</p>
+					</li>
+				))}
 			</ol>
 		</div>
 	</section>
 
 	<section class="section section--paper" id="raschet">
-		<div class="container split">
-			<div class="split-head">
+		<div class="container quote">
+			<div class="quote-info">
 				<h2>Расчёт перевозки</h2>
 				<p>Расчёт бесплатный. Чтобы посчитать точнее, напишите:</p>
-				<ul class="dash-list calc-list">
+				<ul class="check-list">
 					<li>что за груз и сколько (тонны, вагоны, контейнеры);</li>
 					<li>откуда и куда;</li>
 					<li>когда нужно отправить.</li>
 				</ul>
-				<p>Можно сразу в <a href="https://wa.me/77052321116">WhatsApp</a> или на <a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a>.</p>
+				<div class="quote-contacts">
+					<a href="tel:+77052321116" class="qc-phone">+7 705 232 1116</a>
+					<a href="https://wa.me/77052321116" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+					<a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a>
+					<span>Кокшетау, ул. Сыздыкова, 18</span>
+				</div>
 			</div>
 			<div class="form-box">
 				<ContactForm lang="ru" />
@@ -102,25 +115,3 @@ import ContactForm from '../../components/ContactForm.astro';
 		</div>
 	</section>
 </Layout>
-
-<style>
-	.hero { padding: 4.5rem 0 4rem; border-bottom: 1px solid var(--line); }
-	.hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; align-items: end; }
-	.hero-kicker { margin: 0 0 1rem; font-size: 0.875rem; color: var(--muted); }
-	.hero-title { font-size: clamp(2rem, 4.2vw, 3.1rem); margin: 0 0 1.25rem; max-width: 18ch; }
-	.hero-lead { font-size: 1.125rem; color: #3b4652; margin: 0 0 2rem; max-width: 36rem; }
-	.hero-actions { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-	.hero-phone { font-weight: 600; font-size: 1.0625rem; color: var(--brand); text-decoration: none; }
-	.hero-facts { border-top: 3px solid var(--brand); padding-top: 1.25rem; font-size: 0.9375rem; }
-
-	.split-head .calc-list { margin-top: 0.75rem; font-size: 0.9375rem; color: var(--muted); }
-	.form-box { background: var(--white); border: 1px solid var(--line); padding: 2rem; max-width: 34rem; }
-
-	@media (max-width: 900px) {
-		.hero { padding: 3rem 0; }
-		.hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-	}
-	@media (max-width: 520px) {
-		.form-box { padding: 1.25rem; }
-	}
-</style>

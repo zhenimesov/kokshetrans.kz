@@ -2,99 +2,112 @@
 import { url } from '../../lib/url.js';
 import Layout from '../../layouts/Layout.astro';
 import ContactForm from '../../components/ContactForm.astro';
+
+const services = [
+	{ id: 'rail', img: 'rail', title: 'Rail freight', text: 'We source and provide wagons, agree loading plans, issue waybills and track wagon location.' },
+	{ id: 'truck', img: 'truck', title: 'Road freight', text: 'Local, domestic and cross-border. Full truckload or groupage.' },
+	{ id: 'container', img: 'container', title: 'Containers', text: '20 ft and 40 ft shipments, including to and from China. Container release, receipt and empty returns.' },
+	{ id: 'customs', img: 'customs', title: 'Customs clearance', text: 'Declarations, duty calculation, help with certificates and permits.' },
+	{ id: 'warehouse', img: 'warehouse', title: 'Warehousing and transshipment', text: 'Storage, wagon-to-truck transfer, labelling, palletising.' },
+];
+
+const steps = [
+	{ title: 'Request', text: 'You tell us what the cargo is, where it goes and when.' },
+	{ title: 'Quote', text: 'We send the rate and transit time. If there are options, we price both.' },
+	{ title: 'Contract and dispatch', text: 'We sign the contract, provide transport and prepare the paperwork.' },
+	{ title: 'In transit and after', text: 'We keep you updated and send closing documents after delivery.' },
+];
 ---
 
 <Layout title="Kokshe Trans Logistics — freight forwarding from Kokshetau" lang="en" description="Kokshe Trans Logistics LLP, Kokshetau, Kazakhstan. Rail and road freight, containers and customs clearance across Kazakhstan, Russia, China and Central Asia.">
 
 	<section class="hero">
-		<div class="container hero-grid">
-			<div>
-				<p class="hero-kicker">Freight forwarder · Kokshetau, Kazakhstan</p>
-				<h1 class="hero-title">Rail and road freight</h1>
-				<p class="hero-lead">We provide wagons and trucks, prepare shipping documents and handle customs. We work across Kazakhstan and with Russia, China and Central Asia.</p>
-				<div class="hero-actions">
-					<a href="#quote" class="btn btn-primary">Request a quote</a>
-					<a href="tel:+77052321116" class="hero-phone">+7 705 232 1116</a>
-				</div>
+		<picture class="hero-bg" aria-hidden="true">
+			<source media="(max-width: 800px)" srcset={url('img/hero-sm.webp')} />
+			<img src={url('img/hero.webp')} alt="" fetchpriority="high" />
+		</picture>
+		<div class="container hero-inner">
+			<p class="hero-kicker">Freight forwarder · Kokshetau, Kazakhstan</p>
+			<h1 class="hero-title">Rail and road freight across Kazakhstan and beyond</h1>
+			<p class="hero-lead">We provide wagons and trucks, prepare shipping documents and handle customs. We work across Kazakhstan and with Russia, China and Central Asia.</p>
+			<div class="hero-actions">
+				<a href="#quote" class="btn btn-primary btn-lg">Request a quote</a>
+				<a href="tel:+77052321116" class="hero-phone">+7 705 232 1116</a>
 			</div>
-
-			<dl class="facts hero-facts">
-				<dt>Wagons</dt>
-				<dd>grain hoppers, gondolas, container flatcars</dd>
-				<dt>Trucks</dt>
-				<dd>1.5 to 20 t, curtain-siders and flatbeds</dd>
-				<dt>Containers</dt>
-				<dd>20 ft and 40 ft</dd>
-				<dt>Routes</dt>
-				<dd>Kazakhstan, Russia, China, Uzbekistan, Turkey</dd>
-				<dt>Office</dt>
-				<dd>18 Syzdykov St., Kokshetau</dd>
-			</dl>
 		</div>
 	</section>
 
-	<section class="section">
-		<div class="container split">
-			<div class="split-head">
+	<div class="container">
+		<dl class="facts-bar">
+			<div><dt>Wagons</dt><dd>grain hoppers, gondolas, container flatcars</dd></div>
+			<div><dt>Trucks</dt><dd>1.5 to 20 t, curtain-siders and flatbeds</dd></div>
+			<div><dt>Containers</dt><dd>20 ft and 40 ft</dd></div>
+			<div><dt>Routes</dt><dd>Kazakhstan, Russia, China, Uzbekistan, Turkey</dd></div>
+		</dl>
+	</div>
+
+	<section class="section services">
+		<div class="container">
+			<div class="section-head">
 				<h2>What we do</h2>
-				<p><a href={url('en/services')}>All services</a></p>
+				<a href={url('en/services')} class="link-arrow">All services</a>
 			</div>
-			<ol class="rows">
-				<li>
-					<span class="num">01</span>
-					<div>
-						<h3>Rail freight</h3>
-						<p>We source and provide wagons, agree loading plans, issue waybills and track wagon location.</p>
+			<ul class="cards">
+				{services.map((s) => (
+					<li class="card">
+						<a href={url(`en/services#${s.id}`)}>
+							<img src={url(`img/${s.img}.webp`)} alt="" width="800" height="520" loading="lazy" />
+							<div class="card-body">
+								<h3>{s.title}</h3>
+								<p>{s.text}</p>
+								<span class="link-arrow">More</span>
+							</div>
+						</a>
+					</li>
+				))}
+				<li class="card card--cta">
+					<div class="card-body">
+						<h3>Didn't find what you need?</h3>
+						<p>Call us, tell us about your cargo, and we'll suggest the best way to ship it.</p>
+						<a href="tel:+77052321116" class="cta-phone">+7 705 232 1116</a>
+						<a href="https://wa.me/77052321116" class="btn btn-light" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
 					</div>
-					<a class="more" href={url('en/services#rail')}>More</a>
 				</li>
-				<li>
-					<span class="num">02</span>
-					<div>
-						<h3>Road freight</h3>
-						<p>Local, domestic and cross-border. Full truckload or groupage.</p>
-					</div>
-					<a class="more" href={url('en/services#truck')}>More</a>
-				</li>
-				<li>
-					<span class="num">03</span>
-					<div>
-						<h3>Containers</h3>
-						<p>20 ft and 40 ft shipments, including to and from China. Container release, receipt and empty returns.</p>
-					</div>
-					<a class="more" href={url('en/services#container')}>More</a>
-				</li>
-				<li>
-					<span class="num">04</span>
-					<div>
-						<h3>Customs clearance</h3>
-						<p>Declarations, duty calculation, help with certificates and permits.</p>
-					</div>
-					<a class="more" href={url('en/services#customs')}>More</a>
-				</li>
-				<li>
-					<span class="num">05</span>
-					<div>
-						<h3>Warehousing and transshipment</h3>
-						<p>Storage, wagon-to-truck transfer, labelling, palletising.</p>
-					</div>
-					<a class="more" href={url('en/services#warehouse')}>More</a>
-				</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="steps-band">
+		<div class="container">
+			<h2>How a shipment works</h2>
+			<ol class="process">
+				{steps.map((s, i) => (
+					<li>
+						<span class="step-num">{i + 1}</span>
+						<h3>{s.title}</h3>
+						<p>{s.text}</p>
+					</li>
+				))}
 			</ol>
 		</div>
 	</section>
 
 	<section class="section section--paper" id="quote">
-		<div class="container split">
-			<div class="split-head">
+		<div class="container quote">
+			<div class="quote-info">
 				<h2>Get a quote</h2>
 				<p>Quotes are free. To price it accurately, tell us:</p>
-				<ul class="dash-list calc-list">
+				<ul class="check-list">
 					<li>what the cargo is and how much (tonnes, wagons, containers);</li>
 					<li>from where and to where;</li>
 					<li>when it needs to ship.</li>
 				</ul>
-				<p>You can also message us on <a href="https://wa.me/77052321116">WhatsApp</a> or email <a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a>.</p>
+				<div class="quote-contacts">
+					<a href="tel:+77052321116" class="qc-phone">+7 705 232 1116</a>
+					<a href="https://wa.me/77052321116" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+					<a href="mailto:info@kokshetrans.kz">info@kokshetrans.kz</a>
+					<span>18 Syzdykov St., Kokshetau</span>
+				</div>
 			</div>
 			<div class="form-box">
 				<ContactForm lang="en" />
@@ -102,25 +115,3 @@ import ContactForm from '../../components/ContactForm.astro';
 		</div>
 	</section>
 </Layout>
-
-<style>
-	.hero { padding: 4.5rem 0 4rem; border-bottom: 1px solid var(--line); }
-	.hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 4rem; align-items: end; }
-	.hero-kicker { margin: 0 0 1rem; font-size: 0.875rem; color: var(--muted); }
-	.hero-title { font-size: clamp(2rem, 4.2vw, 3.1rem); margin: 0 0 1.25rem; max-width: 18ch; }
-	.hero-lead { font-size: 1.125rem; color: #3b4652; margin: 0 0 2rem; max-width: 36rem; }
-	.hero-actions { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
-	.hero-phone { font-weight: 600; font-size: 1.0625rem; color: var(--brand); text-decoration: none; }
-	.hero-facts { border-top: 3px solid var(--brand); padding-top: 1.25rem; font-size: 0.9375rem; }
-
-	.split-head .calc-list { margin-top: 0.75rem; font-size: 0.9375rem; color: var(--muted); }
-	.form-box { background: var(--white); border: 1px solid var(--line); padding: 2rem; max-width: 34rem; }
-
-	@media (max-width: 900px) {
-		.hero { padding: 3rem 0; }
-		.hero-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-	}
-	@media (max-width: 520px) {
-		.form-box { padding: 1.25rem; }
-	}
-</style>
